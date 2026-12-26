@@ -10,6 +10,7 @@ extensions/*
 !extensions/pyRevitTutor.extension/
 !extensions/extensions.json
 !extensions/pyRevitBundlesCreatorExtension.extension/
+!extensions/AnArch.extension/
 # Generated product binaries (build locally or download from CI artifacts)
 bin/
 

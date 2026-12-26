@@ -34,3 +34,9 @@ A blanket find-and-replace of `pyrevit` is explicitly avoided: the string appear
 ## Build note
 
 Building requires Windows: .NET 10 SDK, MSBuild, Go, Inno Setup 6 and WiX v3. Core build: `cd build && dotnet run -c Release -- ci`. Final build and Revit 2025 testing run on Windows (local PC or GitHub Actions).
+
+## Display-brand status (2026-12-26)
+
+- Done: README rebranded to An Arch BIM Tools with `docs/static/AnArchBanner.svg` and `docs/static/AnArchLogo.svg`; badges point at this fork; upstream credit and GPL-3.0 notice kept.
+- Done: new built-in `extensions/AnArch.extension` providing the **An Arch** ribbon tab with an About button. Not yet tested inside Revit 2025.
+- Deferred to the tested technical-identifier step: renaming the shared `pyRevit.tab` folders (Core, Tools, Tags and Templates extensions all contribute panels to that one tab), the loader tab prefix in `RibbonScanner.cs`, installer/product names and PNG icons. Renaming folders is a delete-plus-add change and must be verified with a Windows build and a Revit 2025 load/reload test before release.
