@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RevitAddIns>
+  <AddIn Type="Application">
+    <Name>An Arch BIM Tools</Name>
+    <Assembly>__ANARCH_DLL_PATH__</Assembly>
+    <AddInId>4ab133d7-b9db-42a9-bd63-93213d3e5439</AddInId>
+    <FullClassName>AnArch.App</FullClassName>
+    <VendorId>ANARCH</VendorId>
+    <VendorDescription>An Arch BIM Tools - standalone architecture QA tools for Revit. No pyRevit required.</VendorDescription>
+  </AddIn>
+</RevitAddIns>

@@ -1,28 +1,27 @@
 // AnArchSetup installs and updates An Arch BIM Tools.
 //
-// What it does today (v0.1.0):
-//   - Installs/updates the AnArch pyRevit extension (the "An Arch" ribbon
-//     tab) into %APPDATA%\pyRevit\Extensions\AnArch.extension. Python tools
-//     can then be hot-reloaded inside Revit (pyRevit tab > Reload) without
-//     closing Revit.
-//   - Checks GitHub Releases of hyhydro-dotcom/an-arch-bim-tools for a newer
-//     an-arch-extension.zip and applies it the same way.
-//   - Stages core (DLL) updates under %LOCALAPPDATA%\AnArchBIMTools\updates
-//     instead of touching files Revit has loaded; a staged core update is
-//     applied on the next run when Revit is closed, because Windows locks
-//     DLLs that Revit has loaded.
+// v0.2.0: standalone native Revit add-in. Creates its own "An Arch" ribbon
+// tab in Revit 2025. No pyRevit required, nothing is installed into pyRevit.
 //
-// Based on pyRevit (GPL-3.0). Independent project, not affiliated with Autodesk.
+//   - Installs AnArchAddin.dll to %LOCALAPPDATA%\AnArchBIMTools\addin\2025
+//     and writes AnArch.addin to %APPDATA%\Autodesk\Revit\Addins\2025.
+//   - Removes the legacy v0.1 pyRevit extension folder if present.
+//   - Checks GitHub Releases for an-arch-addin.zip. Native DLLs are locked
+//     while Revit runs, so an update downloaded while Revit is open is
+//     staged under %LOCALAPPDATA%\AnArchBIMTools\updates and applied by
+//     running this installer again after closing Revit; the new version
+//     then loads on the next Revit launch.
+//
+// Independent project, not affiliated with Autodesk.
 package main
 
 import (
 	"archive/zip"
-	"embed"
+	_ "embed"
 	"encoding/json"
 	"flag"
 	"fmt"
 	"io"
-	"io/fs"
 	"net/http"
 	"os"
 	"os/exec"
@@ -33,14 +32,18 @@ import (
 )
 
 const (
-	version     = "0.1.0"
+	version     = "0.2.0"
 	repoAPI     = "https://api.github.com/repos/hyhydro-dotcom/an-arch-bim-tools/releases/latest"
-	assetName   = "an-arch-extension.zip"
+	assetName   = "an-arch-addin.zip"
 	productName = "An Arch BIM Tools"
+	revitYear   = "2025"
 )
 
-//go:embed all:embedded
-var embedded embed.FS
+//go:embed embedded/AnArchAddin.dll
+var addinDLL []byte
+
+//go:embed embedded/AnArch.addin
+var addinManifest string
 
 func appData() string {
 	if v := os.Getenv("APPDATA"); v != "" {
@@ -58,8 +61,12 @@ func localAppData() string {
 	return filepath.Join(home, "AppData", "Local")
 }
 
-func extensionDir() string {
-	return filepath.Join(appData(), "pyRevit", "Extensions", "AnArch.extension")
+func dllDir() string {
+	return filepath.Join(localAppData(), "AnArchBIMTools", "addin", revitYear)
+}
+
+func manifestDir() string {
+	return filepath.Join(appData(), "Autodesk", "Revit", "Addins", revitYear)
 }
 
 func stageDir() string {
@@ -74,26 +81,28 @@ func revitRunning() bool {
 	return err == nil && strings.Contains(string(out), "Revit.exe")
 }
 
-func installEmbedded() error {
-	dest := extensionDir()
-	return fs.WalkDir(embedded, "embedded/AnArch.extension", func(path string, d fs.DirEntry, err error) error {
-		if err != nil {
-			return err
+func installDLL(dll []byte) error {
+	if err := os.MkdirAll(dllDir(), 0o755); err != nil {
+		return err
+	}
+	dllPath := filepath.Join(dllDir(), "AnArchAddin.dll")
+	if err := os.WriteFile(dllPath, dll, 0o644); err != nil {
+		return err
+	}
+	if err := os.MkdirAll(manifestDir(), 0o755); err != nil {
+		return err
+	}
+	manifest := strings.ReplaceAll(addinManifest, "__ANARCH_DLL_PATH__", dllPath)
+	return os.WriteFile(filepath.Join(manifestDir(), "AnArch.addin"), []byte(manifest), 0o644)
+}
+
+func removeLegacyPyRevitExtension() {
+	legacy := filepath.Join(appData(), "pyRevit", "Extensions", "AnArch.extension")
+	if _, err := os.Stat(legacy); err == nil {
+		if err := os.RemoveAll(legacy); err == nil {
+			fmt.Println("Removed legacy v0.1 pyRevit extension:", legacy)
 		}
-		rel, _ := filepath.Rel("embedded/AnArch.extension", path)
-		target := filepath.Join(dest, rel)
-		if d.IsDir() {
-			return os.MkdirAll(target, 0o755)
-		}
-		data, err := embedded.ReadFile(path)
-		if err != nil {
-			return err
-		}
-		if err := os.MkdirAll(filepath.Dir(target), 0o755); err != nil {
-			return err
-		}
-		return os.WriteFile(target, data, 0o644)
-	})
+	}
 }
 
 type release struct {
@@ -115,7 +124,7 @@ func checkRelease() (*release, string, error) {
 	}
 	defer resp.Body.Close()
 	if resp.StatusCode == http.StatusNotFound {
-		return nil, "", nil // no release published yet
+		return nil, "", nil
 	}
 	if resp.StatusCode != http.StatusOK {
 		return nil, "", fmt.Errorf("GitHub API: %s", resp.Status)
@@ -154,43 +163,23 @@ func download(url, dest string) error {
 	return err
 }
 
-func unzipTo(zipPath, dest string) error {
+func dllFromZip(zipPath string) ([]byte, error) {
 	r, err := zip.OpenReader(zipPath)
 	if err != nil {
-		return err
+		return nil, err
 	}
 	defer r.Close()
 	for _, f := range r.File {
-		target := filepath.Join(dest, f.Name)
-		if !strings.HasPrefix(target, filepath.Clean(dest)+string(os.PathSeparator)) {
-			return fmt.Errorf("unsafe path in zip: %s", f.Name)
-		}
-		if f.FileInfo().IsDir() {
-			if err := os.MkdirAll(target, 0o755); err != nil {
-				return err
+		if filepath.Base(f.Name) == "AnArchAddin.dll" {
+			rc, err := f.Open()
+			if err != nil {
+				return nil, err
 			}
-			continue
-		}
-		if err := os.MkdirAll(filepath.Dir(target), 0o755); err != nil {
-			return err
-		}
-		rc, err := f.Open()
-		if err != nil {
-			return err
-		}
-		out, err := os.Create(target)
-		if err != nil {
-			rc.Close()
-			return err
-		}
-		_, err = io.Copy(out, rc)
-		out.Close()
-		rc.Close()
-		if err != nil {
-			return err
+			defer rc.Close()
+			return io.ReadAll(rc)
 		}
 	}
-	return nil
+	return nil, fmt.Errorf("AnArchAddin.dll not found in %s", zipPath)
 }
 
 func writeState(tag string) {
@@ -200,7 +189,9 @@ func writeState(tag string) {
 		"installer_version": version,
 		"release_tag":       tag,
 		"installed_at":      time.Now().Format(time.RFC3339),
-		"extension_dir":     extensionDir(),
+		"dll_path":          filepath.Join(dllDir(), "AnArchAddin.dll"),
+		"manifest_path":     filepath.Join(manifestDir(), "AnArch.addin"),
+		"standalone":        "true",
 	}
 	data, _ := json.MarshalIndent(state, "", "  ")
 	_ = os.WriteFile(filepath.Join(dir, "state.json"), data, 0o644)
@@ -211,20 +202,15 @@ func main() {
 	checkOnly := flag.Bool("check", false, "only check for updates")
 	flag.Parse()
 	if *showVersion {
-		fmt.Printf("%s Setup %s\n", productName, version)
+		fmt.Printf("%s Setup %s (standalone, no pyRevit)\n", productName, version)
 		return
 	}
 
 	fmt.Printf("%s Setup %s\n", productName, version)
-	fmt.Println("Based on pyRevit (GPL-3.0). First target: Revit 2025.")
+	fmt.Println("Standalone An Arch tab for Revit 2025. No pyRevit required.")
 	fmt.Println()
 
 	running := revitRunning()
-	if running {
-		fmt.Println("Revit is running: Python tools will update hot via Reload;")
-		fmt.Println("core DLL updates are staged and applied on next Revit start.")
-	}
-
 	rel, assetURL, err := checkRelease()
 	if err != nil {
 		fmt.Println("Update check failed (offline?):", err)
@@ -239,35 +225,48 @@ func main() {
 		return
 	}
 
+	dll := addinDLL
+	tag := "bundled-" + version
 	if rel != nil && assetURL != "" {
 		fmt.Println("Downloading update", rel.TagName, "...")
 		zipPath := filepath.Join(stageDir(), assetName)
 		if err := download(assetURL, zipPath); err != nil {
 			fmt.Println("Download failed:", err)
 			fmt.Println("Falling back to the bundled version.")
-		} else if err := unzipTo(zipPath, filepath.Join(appData(), "pyRevit", "Extensions")); err != nil {
-			fmt.Println("Unzip failed:", err)
+		} else if downloaded, err := dllFromZip(zipPath); err != nil {
+			fmt.Println("Update package invalid:", err)
 			fmt.Println("Falling back to the bundled version.")
 		} else {
-			writeState(rel.TagName)
-			fmt.Println("Updated extension installed to:", extensionDir())
-			fmt.Println("In Revit: pyRevit tab > Reload to apply without closing Revit.")
-			pause()
-			return
+			dll = downloaded
+			tag = rel.TagName
 		}
 	} else if rel == nil {
 		fmt.Println("No published release yet; installing the bundled version.")
 	}
 
-	if err := installEmbedded(); err != nil {
+	if running {
+		staged := filepath.Join(stageDir(), "AnArchAddin.dll")
+		_ = os.MkdirAll(stageDir(), 0o755)
+		if err := os.WriteFile(staged, dll, 0o644); err == nil {
+			fmt.Println("Revit is running, so the native DLL cannot be replaced now.")
+			fmt.Println("Update staged at:", staged)
+			fmt.Println("Close Revit, run this installer again, then reopen Revit.")
+			pause()
+			return
+		}
+	}
+
+	if err := installDLL(dll); err != nil {
 		fmt.Println("Install failed:", err)
 		pause()
 		os.Exit(1)
 	}
-	writeState("bundled-" + version)
-	fmt.Println("Installed An Arch tab to:", extensionDir())
-	fmt.Println("Open Revit 2025 (pyRevit must be installed), or if Revit is")
-	fmt.Println("already open: pyRevit tab > Reload. No need to close Revit.")
+	removeLegacyPyRevitExtension()
+	writeState(tag)
+	fmt.Println("Installed standalone An Arch tab for Revit 2025.")
+	fmt.Println("DLL:", filepath.Join(dllDir(), "AnArchAddin.dll"))
+	fmt.Println("Manifest:", filepath.Join(manifestDir(), "AnArch.addin"))
+	fmt.Println("Open Revit 2025 - the An Arch tab appears on its own.")
 	fmt.Println("Run this file again any time to check for updates.")
 	pause()
 }
