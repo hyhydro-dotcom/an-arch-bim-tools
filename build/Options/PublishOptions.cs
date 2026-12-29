@@ -2,7 +2,7 @@ namespace Build.Options;
 
 public sealed class PublishOptions
 {
-    public string Repository { get; set; } = "pyrevitlabs/pyRevit";
+    public string Repository { get; set; } = "hyhydro-dotcom/an-arch-bim-tools";
 
     public string ChocoSource { get; set; } = "https://push.chocolatey.org/";
 

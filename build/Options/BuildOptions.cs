@@ -2,7 +2,7 @@ namespace Build.Options;
 
 public sealed class BuildOptions
 {
-    public string MainRepository { get; set; } = "pyrevitlabs/pyRevit";
+    public string MainRepository { get; set; } = "hyhydro-dotcom/an-arch-bim-tools";
 
     public string Configuration { get; set; } = "Release";
 

@@ -159,12 +159,12 @@ public static partial class VersionHelper
 
     public static string GetReleaseDownloadBaseUrl(string buildVersionUrlSafe)
     {
-        return $"https://github.com/pyrevitlabs/pyRevit/releases/download/v{buildVersionUrlSafe}/";
+        return $"https://github.com/hyhydro-dotcom/an-arch-bim-tools/releases/download/v{buildVersionUrlSafe}/";
     }
 
     public static string GetReleaseTagUrl(string buildVersionUrlSafe)
     {
-        return $"https://github.com/pyrevitlabs/pyRevit/releases/tag/v{buildVersionUrlSafe}/";
+        return $"https://github.com/hyhydro-dotcom/an-arch-bim-tools/releases/tag/v{buildVersionUrlSafe}/";
     }
 
     public static string GetCloneBinAssetName(string buildVersion)
