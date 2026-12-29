@@ -83,7 +83,7 @@ public static class PyRevitPaths
     ];
     public static string VerifyLibGit2Script => Path.Combine(ReleasePath, "Verify-LibGit2NativeDll.ps1");
 
-    public static string PyRevitInnoProductCode => "f2a3da53-6f34-41d5-abbd-389ffa7f4d5f";
+    public static string PyRevitInnoProductCode => "95da05d6-ed2b-4779-8ad2-38e73f6ce9c2";
     public static string PyRevitCliInnoProductCode => "9557b432-cf79-4ece-91cf-b8f996c88b47";
     public static string PyRevitCliUpgradeCode => "618520c4-0c3a-4e8d-8e8a-b74db3f3592b";
     public static string WipVersionExtension => "-wip";
