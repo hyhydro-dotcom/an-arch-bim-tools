@@ -96,7 +96,7 @@ public static class PyRevitPaths
     public static string PyRevitCliMsiProps => Path.Combine(ReleasePath, "pyrevit-cli.props");
     public static string PyRevitCliMsiProject => Path.Combine(ReleasePath, "pyrevit-cli.wixproj");
 
-    public static string PyRevitInstallerName => "pyRevit_{0}_signed";
+    public static string PyRevitInstallerName => "AnArchBIMTools_{0}";
     public static string PyRevitAdminInstallerName => "pyRevit_{0}_admin_signed";
     public static string PyRevitCliInstallerName => "pyRevit_CLI_{0}_signed";
     public static string PyRevitCliAdminInstallerName => "pyRevit_CLI_{0}_admin_signed";

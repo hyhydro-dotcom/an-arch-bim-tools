@@ -1,8 +1,8 @@
-#define MyAppName "pyRevit"
-#define MyAppUUID "f2a3da53-6f34-41d5-abbd-389ffa7f4d5f"
+#define MyAppName "An Arch BIM Tools"
+#define MyAppUUID "95da05d6-ed2b-4779-8ad2-38e73f6ce9c2"
 #define MyAppVersion "7.0.0.26278"
-#define MyAppPublisher "pyRevitLabs"
-#define MyAppURL "pyrevitlabs.io"
+#define MyAppPublisher "An Arch"
+#define MyAppURL "github.com/hyhydro-dotcom/an-arch-bim-tools"
 #include "CodeDependencies.iss"
 
 [Setup]
@@ -15,7 +15,7 @@ AppPublisher={#MyAppPublisher}
 AppPublisherURL={#MyAppURL}
 AppSupportURL={#MyAppURL}
 AppUpdatesURL={#MyAppURL}
-AppCopyright=Copyright © 2014-2026 pyRevitLabs.io
+AppCopyright=An Arch BIM Tools, based on pyRevit (GPL-3.0), Copyright © 2014-2026 pyRevitLabs.io
 LicenseFile=..\LICENSE.txt
 ; Installer
 DefaultGroupName={#MyAppName}
@@ -24,14 +24,15 @@ DisableStartupPrompt=yes
 DisableProgramGroupPage=yes
 ChangesEnvironment=yes
 ;     path
-DefaultDirName={userappdata}\{#MyAppName}-Master
+DefaultDirName={userappdata}\AnArchBIMTools-Master
 UsePreviousAppDir=yes
-;     mode
+;     mode: per-user install only, never request administrator rights
 PrivilegesRequired=lowest
+PrivilegesRequiredOverridesAllowed=
 ; Build info
 OutputDir=..\dist
 ; Keep this list aligned with the installer assets staged by build/.
-OutputBaseFilename=pyRevit_{#MyAppVersion}_signed
+OutputBaseFilename=AnArchBIMTools_{#MyAppVersion}
 SetupIconFile=..\bin\pyrevit.ico
 Compression=lzma
 SolidCompression=yes
@@ -45,15 +46,16 @@ ArchitecturesInstallIn64BitMode=x64compatible
 Name: "english"; MessagesFile: "compiler:Default.isl"
 
 [Components]
-Name: "core"; Description: "pyRevit Core Tools"; Types: full compact custom; Flags: fixed
-Name: "ext"; Description: "pyRevit Extended Extensions"; Types: full custom
-Name: "dev"; Description: "pyRevit Developer Extensions"; Types: custom
-Name: "learn"; Description: "pyRevit Tutorials Extension"; Types: custom
+Name: "core"; Description: "An Arch Core Tools"; Types: full compact custom; Flags: fixed
+Name: "ext"; Description: "An Arch Extended Extensions"; Types: full custom
+Name: "dev"; Description: "An Arch Developer Extensions"; Types: custom
+Name: "learn"; Description: "An Arch Tutorials Extension"; Types: custom
 
 [InstallDelete]
 Type: filesandordirs; Name: "{app}\bin"; Check: IsUpgradeOfThisInstall
 Type: filesandordirs; Name: "{app}\pyrevitlib"; Check: IsUpgradeOfThisInstall
 Type: filesandordirs; Name: "{app}\site-packages"; Check: IsUpgradeOfThisInstall
+Type: filesandordirs; Name: "{app}\extensions\AnArch.extension"; Check: IsUpgradeOfThisInstall
 Type: filesandordirs; Name: "{app}\extensions\pyRevitCore.extension"; Check: IsUpgradeOfThisInstall
 Type: filesandordirs; Name: "{app}\extensions\pyRevitTools.extension"; Check: IsUpgradeOfThisInstall
 Type: filesandordirs; Name: "{app}\extensions\pyRevitTags.extension"; Check: IsUpgradeOfThisInstall
@@ -68,6 +70,7 @@ Type: filesandordirs; Name: "{app}\extensions\pyRevitBundlesCreatorExtension.ext
 Source: "..\bin\*"; DestDir: "{app}\bin"; Flags: ignoreversion recursesubdirs; Components: core dev learn
 ; extensions
 Source: "..\extensions\*"; DestDir: "{app}\extensions"; Flags: ignoreversion; Components: core dev learn
+Source: "..\extensions\AnArch.extension\*"; DestDir: "{app}\extensions\AnArch.extension"; Flags: ignoreversion recursesubdirs; Components: core
 Source: "..\extensions\pyRevitCore.extension\*"; DestDir: "{app}\extensions\pyRevitCore.extension"; Flags: ignoreversion recursesubdirs; Components: core
 Source: "..\extensions\pyRevitTools.extension\*"; DestDir: "{app}\extensions\pyRevitTools.extension"; Flags: ignoreversion recursesubdirs; Components: core
 Source: "..\extensions\pyRevitTags.extension\*"; DestDir: "{app}\extensions\pyRevitTags.extension"; Flags: ignoreversion recursesubdirs; Components: ext
@@ -122,9 +125,9 @@ var
 begin
   Result := '';
   if FindAllUsersInstall(Location) and DirExists(Location) then
-    Result := 'pyRevit is already installed for all users of this computer:' + #13#10 +
+    Result := 'An Arch BIM Tools is already installed for all users of this computer:' + #13#10 +
       '  ' + RemoveBackslash(Location) + #13#10 + #13#10 +
-      'Update it with the all-users installer (pyRevit_<version>_admin_signed.exe), or uninstall it in Windows Settings > Apps before installing pyRevit for your user account only.';
+      'Update it with the all-users installer, or uninstall it in Windows Settings > Apps before installing An Arch BIM Tools for your user account only.';
 end;
 
 function RefuseOtherInstallMode: Boolean;
@@ -227,7 +230,7 @@ begin
     Exit;
   Log('Another pyrevit.exe precedes this install on PATH: ' + ShadowingExe);
   SuppressibleMsgBox(
-    'pyRevit was installed, but another pyrevit.exe comes earlier in the PATH environment variable. The "pyrevit" command keeps running that one:' + #13#10 +
+    'An Arch BIM Tools was installed, but another pyrevit.exe comes earlier in the PATH environment variable. The "pyrevit" command keeps running that one:' + #13#10 +
     '  ' + ShadowingExe + #13#10 + #13#10 +
     'Update or uninstall that installation, or run this one by its full path:' + #13#10 +
     '  ' + ExpandConstant('{app}\bin\pyrevit.exe'),
@@ -240,7 +243,7 @@ begin
   begin
     if not RunPyRevitCommand('env path ensure "' + ExpandConstant('{app}\bin') + '" --scope=user --first') then
       SuppressibleMsgBox(
-        'pyRevit was installed, but the installer could not register the install folder in your user PATH environment variable.' + #13#10 + #13#10 +
+        'An Arch BIM Tools was installed, but the installer could not register the install folder in your user PATH environment variable.' + #13#10 + #13#10 +
         'You may need to manually add the following folder to your user PATH:' + #13#10 +
         '  ' + ExpandConstant('{app}\bin'),
         mbError, MB_OK, MB_OK)
