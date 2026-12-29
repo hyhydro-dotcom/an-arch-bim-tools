@@ -36,7 +36,16 @@ builder.Services.AddOptions<TestSigningOptions>().Bind(builder.Configuration.Get
 builder.Services.Configure<TestSigningOptions>(options => options.Local = modes.SignsWithLocalCertificate);
 builder.Services.AddOptions<PublishOptions>().Bind(builder.Configuration.GetSection("Publish"));
 
-builder.Services.Configure<BuildOptions>(options => options.RequireInstallerTooling = modes.Packages);
+// On GitHub Actions a plain `ci` run also packs the per-user An Arch installer and
+// stages it into bin/, so the unsigned-bin artifact carries the full installer even
+// though the upstream release workflow only runs on pyrevitlabs/pyRevit. Local `ci`
+// runs are unchanged and do not require Inno Setup.
+var packInstallerInCi = modes.Ci
+    && !modes.Packages
+    && !modes.SignsTestBinaries
+    && string.Equals(Environment.GetEnvironmentVariable("GITHUB_ACTIONS"), "true", StringComparison.OrdinalIgnoreCase);
+
+builder.Services.Configure<BuildOptions>(options => options.RequireInstallerTooling = modes.Packages || packInstallerInCi);
 
 if (modes.Release)
 {
@@ -67,6 +76,14 @@ if (modes.Ci)
     builder.Services.AddModule<StageReleaseMetadataModule>();
     builder.Services.AddModule<WriteCiBinManifestModule>();
     builder.Services.AddModule<BinCompleteModule>();
+}
+
+if (packInstallerInCi)
+{
+    builder.Services.AddModule<RejectTestSignedBinariesModule>();
+    builder.Services.AddModule<RestoreStampedMetadataModule>();
+    builder.Services.AddModule<BuildInstallersModule>();
+    builder.Services.AddModule<StageInstallerInBinModule>();
 }
 
 if (modes.Packages)
