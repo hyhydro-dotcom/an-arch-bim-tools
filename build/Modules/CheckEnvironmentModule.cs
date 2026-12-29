@@ -21,17 +21,16 @@ public sealed class CheckEnvironmentModule(IOptions<BuildOptions> buildOptions) 
             .Select(tool => tool.Name)
             .ToList();
 
-        if (buildOptions.Value.RequireInstallerTooling)
+        if (buildOptions.Value.RequireInstallerTooling && !File.Exists(PyRevitPaths.IsccPath))
         {
-            if (string.IsNullOrWhiteSpace(ToolResolutionHelper.ResolveMsBuildExecutable()))
-            {
-                missing.Add("msbuild");
-            }
+            missing.Add($"Inno Setup compiler (ISCC.exe, looked for at {PyRevitPaths.IsccPath})");
         }
 
         if (missing.Count > 0)
         {
-            throw new InvalidOperationException("Missing required build tools: " + string.Join(", ", missing));
+            var message = "Missing required build tools: " + string.Join(", ", missing);
+            Console.WriteLine($"::error::{message}");
+            throw new InvalidOperationException(message);
         }
 
         context.Summary.KeyValue("Build", "Configuration", buildOptions.Value.Configuration);

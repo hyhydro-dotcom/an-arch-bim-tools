@@ -153,8 +153,34 @@ public static class PyRevitPaths
         .. ChocoPackages.Select(package => package.Nuspec),
     ];
 
-    public static string IsccPath =>
-        Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.ProgramFilesX86), "Inno Setup 6", "ISCC.exe");
+    /// <summary>
+    /// Resolves the Inno Setup compiler: <c>ISCC_PATH</c> override, then the standard
+    /// per-machine and per-user install locations, then PATH. Falls back to the classic
+    /// Program Files (x86) location so error messages name the expected path.
+    /// </summary>
+    public static string IsccPath
+    {
+        get
+        {
+            var candidates = new[]
+            {
+                Environment.GetEnvironmentVariable("ISCC_PATH"),
+                Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.ProgramFilesX86), "Inno Setup 6", "ISCC.exe"),
+                Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.ProgramFiles), "Inno Setup 6", "ISCC.exe"),
+                Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "Programs", "Inno Setup 6", "ISCC.exe"),
+                ToolResolutionHelper.ResolveOnPath("ISCC"),
+            };
+            foreach (var candidate in candidates)
+            {
+                if (!string.IsNullOrWhiteSpace(candidate) && File.Exists(candidate))
+                {
+                    return candidate;
+                }
+            }
+
+            return candidates[1]!;
+        }
+    }
 
     public static void Initialize(string? rootOverride = null)
     {

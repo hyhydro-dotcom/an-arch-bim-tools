@@ -20,6 +20,7 @@ public sealed class StageInstallerInBinModule : Module
             : [];
         if (installers.Length == 0)
         {
+            Console.WriteLine("::error::No An Arch installer (AnArchBIMTools_*.exe) was produced in dist/.");
             throw new FileNotFoundException(
                 "No An Arch installer (AnArchBIMTools_*.exe) was produced in dist/.",
                 PyRevitPaths.DistPath);
