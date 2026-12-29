@@ -30,14 +30,6 @@ public sealed class BuildInstallersModule : Module
                 cancellationToken: cancellationToken);
         }
 
-        var msbuild = ToolResolutionHelper.ResolveMsBuildExecutable()
-            ?? throw new FileNotFoundException("MSBuild was not found. Install Visual Studio Build Tools or run from a Developer shell.");
-
-        await context.Shell.Command.ExecuteCommandLineTool(
-            new GenericCommandLineToolOptions(msbuild)
-            {
-                Arguments = [Path.GetFullPath(PyRevitPaths.PyRevitCliMsiProject)],
-            },
-            cancellationToken: cancellationToken);
+        // No CLI MSI: An Arch is delivered only as the per-user installer above.
     }
 }

@@ -132,12 +132,13 @@ public static class PyRevitPaths
         PyRevitCliAdminInstallerScript,
     ];
 
+    // An Arch ships exactly one installer: the per-user, no-admin An Arch BIM Tools
+    // installer (release/pyrevit.iss). The upstream admin/CLI installer scripts stay
+    // in the tree for reference but are never built, so no artifact can ask for
+    // administrator rights or install a second, pyRevit-branded product.
     public static IReadOnlyList<string> InstallerScripts =>
     [
         PyRevitInstallerScript,
-        PyRevitCliInstallerScript,
-        PyRevitAdminInstallerScript,
-        PyRevitCliAdminInstallerScript,
     ];
 
     public static IReadOnlyList<string> StampedReleaseMetadataFiles =>

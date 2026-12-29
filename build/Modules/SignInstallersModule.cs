@@ -22,18 +22,7 @@ public sealed class SignDistInstallersModule(
 
         files.AddRange(GetInstallerFiles(
             versionInfo.InstallVersion,
-            PyRevitPaths.PyRevitInstallerName,
-            PyRevitPaths.PyRevitAdminInstallerName,
-            PyRevitPaths.PyRevitCliInstallerName,
-            PyRevitPaths.PyRevitCliAdminInstallerName));
-
-        var msiPath = Path.Combine(
-            PyRevitPaths.DistPath,
-            string.Format(PyRevitPaths.PyRevitCliAdminInstallerName, versionInfo.InstallVersion) + ".msi");
-        if (File.Exists(msiPath))
-        {
-            files.Add(msiPath);
-        }
+            PyRevitPaths.PyRevitInstallerName));
 
         await SigningHelper.SignFilesAsync(
             context,

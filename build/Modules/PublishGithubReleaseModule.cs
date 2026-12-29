@@ -14,7 +14,7 @@ namespace Build.Modules;
 
 [SkipIfNoGitHubToken]
 [DependsOn<GenerateReleaseNotesModule>]
-[DependsOn<SignChocoPackageModule>]
+[DependsOn<SignChocoPackageModule>(Optional = true)]
 [DependsOn<StageStandaloneDoctorModule>]
 [DependsOn<SignBinariesModule>(Optional = true)]
 public sealed class PublishGithubReleaseModule(IOptions<PublishOptions> publishOptions) : Module<string>
@@ -29,7 +29,7 @@ public sealed class PublishGithubReleaseModule(IOptions<PublishOptions> publishO
         var gitHubClient = GitHubClientFactory.Create(context);
         var newRelease = new NewRelease("v" + versionInfo.BuildVersion)
         {
-            Name = "pyRevit v" + versionInfo.InstallVersion,
+            Name = "An Arch BIM Tools v" + versionInfo.InstallVersion,
             Body = releaseNotes,
             Draft = publishOptions.Value.DraftRelease,
             Prerelease = versionInfo.IsWip,

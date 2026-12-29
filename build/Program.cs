@@ -74,7 +74,8 @@ if (modes.Packages)
     builder.Services.AddModule<RejectTestSignedBinariesModule>();
     builder.Services.AddModule<RestoreStampedMetadataModule>();
     builder.Services.AddModule<BuildInstallersModule>();
-    builder.Services.AddModule<BuildChocoModule>();
+    // No Chocolatey packages: they wrap the signed admin installer, which An Arch
+    // does not ship (per-user, no-admin delivery only).
     builder.Services.AddModule<StageStandaloneDoctorModule>();
 }
 
@@ -82,7 +83,7 @@ if (modes.Sign || modes.Publish)
 {
     builder.Services.AddModule<SignBinariesModule>();
     builder.Services.AddModule<SignDistInstallersModule>();
-    builder.Services.AddModule<SignChocoPackageModule>();
+    // No Chocolatey signing: An Arch ships no .nupkg (see pack above).
 }
 
 if (modes.SignsTestBinaries)
