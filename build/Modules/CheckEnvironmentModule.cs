@@ -23,7 +23,9 @@ public sealed class CheckEnvironmentModule(IOptions<BuildOptions> buildOptions) 
 
         if (buildOptions.Value.RequireInstallerTooling && !File.Exists(PyRevitPaths.IsccPath))
         {
-            missing.Add($"Inno Setup compiler (ISCC.exe, looked for at {PyRevitPaths.IsccPath})");
+            Console.WriteLine(
+                $"::warning::Inno Setup compiler (ISCC.exe) not found at {PyRevitPaths.IsccPath}; "
+                + "BuildInstallers will install it per-user before packing.");
         }
 
         if (missing.Count > 0)
