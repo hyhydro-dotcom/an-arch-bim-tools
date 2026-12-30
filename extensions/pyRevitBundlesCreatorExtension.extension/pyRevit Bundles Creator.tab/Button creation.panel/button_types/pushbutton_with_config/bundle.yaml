@@ -7,6 +7,7 @@ title:
   es_es: Botón con configuración
   de_de: Pushbutton mit Konfiguration
   pt_br: Botão com Configuração
+  vi: "Nút bấm có cấu hình"
 tooltip:
   en_us: Quality control use shift+click to configure the tests
   ko: 품질 관리 - shift+클릭으로 테스트를 구성합니다
@@ -16,3 +17,4 @@ tooltip:
   es_es: "Control de calidad, usa shift+click para configurar las pruebas"
   de_de: Qualitätskontrolle, verwenden Sie shift+click, um die Tests zu konfigurieren
   pt_br: Controle de qualidade use shift+clique para configurar os testes
+  vi: "Kiểm soát chất lượng; dùng Shift+Click để cấu hình các bài kiểm tra"

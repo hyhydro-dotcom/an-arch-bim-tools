@@ -1,3 +1,7 @@
-title: Warning\nReport
-tooltip: Group model warnings by description with counts
+title:
+  en_us: "Warning\\nReport"
+  vi: "Báo cáo\\nCảnh báo"
+tooltip:
+  en_us: "Group model warnings by description with counts"
+  vi: "Nhóm các cảnh báo (Warning) của mô hình theo mô tả kèm số lượng"
 author: An Arch

@@ -1,3 +1,7 @@
-title: Views Not\nOn Sheets
-tooltip: List views that are not placed on any sheet (schedules excluded)
+title:
+  en_us: "Views Not\\nOn Sheets"
+  vi: "View Chưa\\nLên Sheet"
+tooltip:
+  en_us: "List views that are not placed on any sheet (schedules excluded)"
+  vi: "Liệt kê các View chưa được đặt lên bất kỳ Sheet nào (không gồm Schedule)"
 author: An Arch

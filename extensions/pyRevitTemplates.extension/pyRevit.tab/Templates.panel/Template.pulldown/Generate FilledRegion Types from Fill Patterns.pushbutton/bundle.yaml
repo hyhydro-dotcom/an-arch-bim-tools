@@ -7,6 +7,7 @@ title:
   es_es: Generar tipos de regiones rellenas desde patrones de relleno
   de_de: Erstellen neue GefüllteBereich Typen von Füllmustern
   pt_br: Gerar Tipos de Região Preenchida a Partir de Padrões de Preenchimento
+  vi: "Tạo Type FilledRegion từ Fill Pattern"
 tooltip:
   en_us: Generate FilledRegion Types from Fill Patterns
   ko: 채우기 패턴으로 채워진 영역 유형을 생성합니다.
@@ -16,3 +17,4 @@ tooltip:
   es_es: Generar muestras de regiones rellenas
   de_de: Alle im Projekt vorhandene Füllmuster (Zeichen+Modell) werden als neue Gefüllte Bereich Typen angelegt. Die Namen werden übernommen.
   pt_br: Gerar tipos de região preenchida a partir de padrões de preenchimento
+  vi: "Tạo Type FilledRegion từ Fill Pattern"

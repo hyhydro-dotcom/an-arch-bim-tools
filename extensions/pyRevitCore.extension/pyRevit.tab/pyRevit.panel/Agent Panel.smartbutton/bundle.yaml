@@ -1,7 +1,9 @@
 title:
   en_us: "Agent\nPanel"
+  vi: "Bảng\nAgent"
 tooltip:
   en_us: >-
     Open the pyRevit Agent panel. Start a session there to let MCP coding agents read and change
     the open document, pause or end it at any time, and see what the agent is doing.
     Available while a document is open.
+  vi: "Mở bảng Agent của pyRevit. Bắt đầu một phiên tại đó để các agent lập trình MCP đọc và thay đổi tài liệu đang mở, tạm dừng hoặc kết thúc phiên bất cứ lúc nào, và xem agent đang làm gì. Khả dụng khi có tài liệu đang mở."

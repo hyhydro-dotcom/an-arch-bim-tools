@@ -9,6 +9,7 @@ title:
   es_es: Botón para Dynamo Script
   de_de: Pushbutton für Dynamo Script
   pt_br: Botão para Script do Dynamo
+  vi: "Nút bấm cho script Dynamo"
 tooltip:
   en_us: Pushbutton for Dynamo Script
   ko: Dynamo 스크립트 푸시버튼.
@@ -18,3 +19,4 @@ tooltip:
   es_es: Botón para Dynamo Script
   de_de: Pushbutton für Dynamo Script
   pt_br: Botão para script do Dynamo
+  vi: "Nút bấm cho script Dynamo"
