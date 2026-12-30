@@ -1,3 +1,4 @@
+#pragma warning disable ConsoleUse // GitHub Actions workflow commands (::error::/::warning::) must go to stdout directly; the pipeline logger would prefix them and annotations would not register.
 using System.Diagnostics;
 using Build.Helpers;
 using Build.Models;
