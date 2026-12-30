@@ -85,6 +85,7 @@ if (packInstallerInCi)
     builder.Services.AddModule<RestoreStampedMetadataModule>();
     builder.Services.AddModule<BuildInstallersModule>();
     builder.Services.AddModule<StageInstallerInBinModule>();
+    builder.Services.AddModule<PublishInstallerToCiReleaseModule>();
 }
 
 if (modes.Packages)
