@@ -7,6 +7,7 @@ title:
   es_es: Tab Coloring ●
   de_de: Tabs einfärben ●
   pt_br: Colorir Abas ●
+  vi: "Tô màu tab ●"
 tooltip:
   en_us: |-
     Toggle document coloring to help distinguish open documents.
@@ -48,4 +49,5 @@ tooltip:
 
     Clique mantendo a tecla Shift pressionada:
     Listar as cores atribuídas aos documentos ou redefinir o tema de coloração.
+  vi: "Bật/tắt việc tô màu tài liệu để giúp phân biệt các tài liệu đang mở.\n\nShift-click:\nLiệt kê các gán màu tài liệu hoặc đặt lại chủ đề tô màu tài liệu."
 context: zero-doc

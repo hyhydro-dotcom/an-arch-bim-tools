@@ -7,6 +7,7 @@ title:
   es_es: Caja de sección
   de_de: 3D-Schnittbereich
   pt_br: Caixa de Corte
+  vi: "Section Box"
 tooltip:
   en_us: |-
     Toggle the section box behavior configured for the current 3D view.
@@ -48,5 +49,6 @@ tooltip:
 
     Clique mantendo a tecla Shift pressionada:
     Escolher se o botão controla a visibilidade da caixa, seu estado ativo ou uma caixa temporária ao redor dos elementos selecionados.
+  vi: "Bật/tắt hành vi section box được cấu hình cho View 3D hiện tại.\n\nShift-click:\nChọn nút sẽ điều khiển khả năng hiển thị của section box, trạng thái hoạt động, hay một box tạm thời quanh các phần tử đã chọn."
 context:
   - active-3d-view

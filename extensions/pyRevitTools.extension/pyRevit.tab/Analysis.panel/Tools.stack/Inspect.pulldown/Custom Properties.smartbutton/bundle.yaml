@@ -7,6 +7,7 @@ title:
   es_es: Propiedades personalizadas
   de_de: Benutzerdefinierte Eigenschaften
   pt_br: Propriedades personalizadas
+  vi: "Thuộc tính tùy chỉnh"
 tooltip:
   en_us: |-
     Toggle the Custom Properties pane to inspect and edit parameters of the selected Revit element.
@@ -60,5 +61,6 @@ tooltip:
     Clique mantendo a tecla Shift pressionada:
     Abrir configuração para adicionar ou remover parâmetros rastreados
     e habilitar ou desabilitar o painel na inicialização.
+  vi: "Bật/tắt panel Custom Properties để kiểm tra và chỉnh sửa Parameter của phần tử Revit đã chọn.\n\nShift-click:\nCấu hình các Parameter được theo dõi và việc panel có mở khi khởi động hay không."
 context: zero-doc
 min_revit_version: 2022

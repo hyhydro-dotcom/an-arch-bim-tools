@@ -1,4 +1,3 @@
-tooltip: >-
-  Runs the __revit__ host-handle checks through ScriptExecutor, the injection
-  site smart buttons and combo boxes use. The Test * Revit Handle pushbuttons
-  cover the runtime-engine site instead.
+tooltip:
+  en_us: "Runs the __revit__ host-handle checks through ScriptExecutor, the injection site smart buttons and combo boxes use. The Test * Revit Handle pushbuttons cover the runtime-engine site instead."
+  vi: "Chạy các kiểm tra host-handle của __revit__ thông qua ScriptExecutor, vị trí tiêm (injection site) mà smart button và combo box sử dụng. Các pushbutton Test * Revit Handle bao phủ vị trí runtime-engine thay vào đó."

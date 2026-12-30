@@ -1,3 +1,7 @@
-title: Test CPython Forms
-tooltip: Run the rollback-only CPython forms acceptance suite against the active project.
+title:
+  en_us: "Test CPython Forms"
+  vi: "Kiểm tra Forms CPython"
+tooltip:
+  en_us: "Run the rollback-only CPython forms acceptance suite against the active project."
+  vi: "Chạy bộ kiểm tra nghiệm thu forms CPython chỉ rollback (rollback-only) trên project đang hoạt động."
 context: doc-project

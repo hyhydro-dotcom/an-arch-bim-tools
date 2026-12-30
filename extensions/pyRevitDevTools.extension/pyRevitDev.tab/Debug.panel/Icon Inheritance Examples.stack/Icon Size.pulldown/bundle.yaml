@@ -1,6 +1,10 @@
-title: Icon Size
+title:
+  en_us: "Icon Size"
+  vi: "Kích thước Icon"
 large_icon: true
-tooltip: This stacked pulldown opts into large icon display and has children with inherited icons.
+tooltip:
+  en_us: "This stacked pulldown opts into large icon display and has children with inherited icons."
+  vi: "Pulldown dạng stack này chọn hiển thị icon lớn và có các nút con với icon kế thừa."
 layout:
   - Default Inherited
   - Large Inherited

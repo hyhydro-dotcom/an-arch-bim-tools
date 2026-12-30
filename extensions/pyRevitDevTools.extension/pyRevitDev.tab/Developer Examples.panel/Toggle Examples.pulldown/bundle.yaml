@@ -1,5 +1,9 @@
-title: Toggle Examples
-tooltip: Smart button examples, and a command that reads what a checkbox stored
+title:
+  en_us: "Toggle Examples"
+  vi: "Ví dụ Toggle"
+tooltip:
+  en_us: "Smart button examples, and a command that reads what a checkbox stored"
+  vi: "Ví dụ smart button, và một lệnh đọc dữ liệu checkbox đã lưu"
 layout:
   - Remembered Toggle
   - View Counter

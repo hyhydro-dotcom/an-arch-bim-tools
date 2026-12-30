@@ -30,7 +30,7 @@ public static class GitHubRepositoryHelper
                 NormalizeRepositoryName(gitHubRepositoryName));
         }
 
-        return ("pyrevitlabs", "pyRevit");
+        return ("hyhydro-dotcom", "an-arch-bim-tools");
     }
 
     public static string NormalizeRepositoryName(string name)

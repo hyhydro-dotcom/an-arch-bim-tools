@@ -1,3 +1,7 @@
-title: No Inherited Icon
+title:
+  en_us: "No Inherited Icon"
+  vi: "Không kế thừa Icon"
 inherit_icon: false
-tooltip: This child has no icon and should not inherit the pulldown icon.
+tooltip:
+  en_us: "This child has no icon and should not inherit the pulldown icon."
+  vi: "Nút con này không có icon và không được kế thừa icon của pulldown."

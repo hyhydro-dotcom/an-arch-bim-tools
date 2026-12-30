@@ -1,5 +1,7 @@
 author: '{{author}}'
 context: zero-doc
-title: Test Persistent Engine (NonModal)
+title:
+  en_us: "Test Persistent Engine (NonModal)"
+  vi: "Kiểm tra Persistent Engine (NonModal)"
 engine:
   persistent: true

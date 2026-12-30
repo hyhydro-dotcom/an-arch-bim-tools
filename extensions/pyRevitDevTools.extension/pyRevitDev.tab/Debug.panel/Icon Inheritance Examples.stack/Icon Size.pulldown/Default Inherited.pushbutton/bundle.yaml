@@ -1,2 +1,6 @@
-title: Default Inherited
-tooltip: Inherits the pulldown icon with the default compact icon size.
+title:
+  en_us: "Default Inherited"
+  vi: "Kế thừa mặc định"
+tooltip:
+  en_us: "Inherits the pulldown icon with the default compact icon size."
+  vi: "Kế thừa icon của pulldown với kích thước icon nhỏ gọn mặc định."

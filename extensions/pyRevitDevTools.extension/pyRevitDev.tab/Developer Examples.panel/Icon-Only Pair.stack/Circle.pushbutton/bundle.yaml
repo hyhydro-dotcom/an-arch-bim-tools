@@ -1,3 +1,7 @@
-title: Circle
-tooltip: Circle button of an icon-only stack. The title is not shown, so the tooltip names it.
+title:
+  en_us: "Circle"
+  vi: "Hình tròn"
+tooltip:
+  en_us: "Circle button of an icon-only stack. The title is not shown, so the tooltip names it."
+  vi: "Nút hình tròn của một stack chỉ có icon. Tiêu đề không được hiển thị, nên tooltip sẽ nêu tên nút."
 large_icon: true

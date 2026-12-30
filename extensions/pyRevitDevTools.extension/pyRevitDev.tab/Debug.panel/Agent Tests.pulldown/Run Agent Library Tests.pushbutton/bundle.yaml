@@ -1,8 +1,9 @@
-title: Run Agent Library Tests
-tooltip: >-
-  Check the MCP server's skills and library tools through a short-lived
-  pyrevit mcp process, and the pyrevitlib side of the automation operations
-  on both engines. Uses the same scratch projects as Run Agent Tests.
+title:
+  en_us: "Run Agent Library Tests"
+  vi: "Chạy kiểm tra thư viện Agent"
+tooltip:
+  en_us: "Check the MCP server's skills and library tools through a short-lived pyrevit mcp process, and the pyrevitlib side of the automation operations on both engines. Uses the same scratch projects as Run Agent Tests."
+  vi: "Kiểm tra các skill của máy chủ MCP và công cụ thư viện thông qua một tiến trình pyrevit mcp ngắn hạn, cùng phía pyrevitlib của các thao tác tự động hóa trên cả hai engine. Dùng cùng các dự án tạm (scratch project) như Run Agent Tests."
 context: zero-doc
 engine:
   clean: true

@@ -7,6 +7,7 @@ title:
   es_es: Renombrar hojas PDF ●
   de_de: PDF Pläne umbenennen ●
   pt_br: Renomear Folhas PDF ●
+  vi: "Đổi tên Sheet PDF ●"
 tooltip:
   en_us: |-
     Rename printed PDF files using their sheet numbers and names, removing the central model name. Choose the folder containing the PDFs.
@@ -54,4 +55,5 @@ tooltip:
     
     Clique mantendo a tecla Shift pressionada:
     Renomear arquivos na área de trabalho
+  vi: "Đổi tên các file PDF đã in theo số hiệu và tên Sheet của chúng, loại bỏ tên mô hình trung tâm. Chọn thư mục chứa các file PDF.\n\nShift-click:\nĐổi tên các file PDF phù hợp trên Desktop."
 context: zero-doc

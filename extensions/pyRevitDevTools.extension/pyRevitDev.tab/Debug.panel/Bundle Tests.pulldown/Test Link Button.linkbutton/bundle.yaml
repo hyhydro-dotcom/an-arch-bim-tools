@@ -1,5 +1,9 @@
-title: Test Link Button (Custom Title)
-tooltip: Test Link Button Tooltip
+title:
+  en_us: "Test Link Button (Custom Title)"
+  vi: "Kiểm tra nút liên kết (Tiêu đề tùy chỉnh)"
+tooltip:
+  en_us: "Test Link Button Tooltip"
+  vi: "Tooltip kiểm tra nút liên kết"
 author: "{{author}}"
 highlight: new
 assembly: PyRevitTestBundles

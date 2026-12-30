@@ -1,5 +1,9 @@
-title: Test Direct Class Invoke (ExecParams)
-tooltip: Test Direct Class Invoke with ExecParams Tooltip
+title:
+  en_us: "Test Direct Class Invoke (ExecParams)"
+  vi: "Kiểm tra gọi trực tiếp class (ExecParams)"
+tooltip:
+  en_us: "Test Direct Class Invoke with ExecParams Tooltip"
+  vi: "Tooltip kiểm tra gọi trực tiếp class với ExecParams"
 author: "{{author}}"
 highlight: new
 context: zero-doc

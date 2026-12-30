@@ -1,13 +1,8 @@
-title: Test CheckBox
+title:
+  en_us: "Test CheckBox"
+  vi: "Kiểm tra CheckBox"
 help_url: https://docs.pyrevitlabs.io/extensions/#bundle-structure
-tooltip: >-
-  Test CheckBox - demonstrates the pyRevit CheckBox bundle
-
-  This CheckBox demonstrates:
-
-  - The checked key for the initial state
-
-  - __chk_init__ restoring the last saved state on load
-
-  - __chk_on_change__ saving every new state
+tooltip:
+  en_us: "Test CheckBox - demonstrates the pyRevit CheckBox bundle\nThis CheckBox demonstrates:\n- The checked key for the initial state\n- __chk_init__ restoring the last saved state on load\n- __chk_on_change__ saving every new state"
+  vi: "Kiểm tra CheckBox - minh họa bundle CheckBox của pyRevit\nCheckBox này minh họa:\n- Khóa checked cho trạng thái ban đầu\n- __chk_init__ khôi phục trạng thái đã lưu gần nhất khi tải\n- __chk_on_change__ lưu mọi trạng thái mới"
 checked: false

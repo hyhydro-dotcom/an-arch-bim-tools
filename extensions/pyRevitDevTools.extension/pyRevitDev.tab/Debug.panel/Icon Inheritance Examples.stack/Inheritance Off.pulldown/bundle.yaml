@@ -1,6 +1,10 @@
-title: Inheritance Off
+title:
+  en_us: "Inheritance Off"
+  vi: "Tắt kế thừa"
 inherit_icon: false
-tooltip: Shows that child buttons without icons stay iconless when inheritance is disabled.
+tooltip:
+  en_us: "Shows that child buttons without icons stay iconless when inheritance is disabled."
+  vi: "Cho thấy các nút con không có icon sẽ vẫn không có icon khi tính năng kế thừa bị tắt."
 layout:
   - No Inherited Icon
   - Own Icon

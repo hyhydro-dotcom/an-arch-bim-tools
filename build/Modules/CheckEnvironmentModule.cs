@@ -1,3 +1,4 @@
+#pragma warning disable ConsoleUse // GitHub Actions workflow commands (::error::/::warning::) must go to stdout directly; the pipeline logger would prefix them and annotations would not register.
 using Build.Helpers;
 using Build.Options;
 using Microsoft.Extensions.Options;
@@ -21,17 +22,18 @@ public sealed class CheckEnvironmentModule(IOptions<BuildOptions> buildOptions) 
             .Select(tool => tool.Name)
             .ToList();
 
-        if (buildOptions.Value.RequireInstallerTooling)
+        if (buildOptions.Value.RequireInstallerTooling && !File.Exists(PyRevitPaths.IsccPath))
         {
-            if (string.IsNullOrWhiteSpace(ToolResolutionHelper.ResolveMsBuildExecutable()))
-            {
-                missing.Add("msbuild");
-            }
+            Console.WriteLine(
+                $"::warning::Inno Setup compiler (ISCC.exe) not found at {PyRevitPaths.IsccPath}; "
+                + "BuildInstallers will install it per-user before packing.");
         }
 
         if (missing.Count > 0)
         {
-            throw new InvalidOperationException("Missing required build tools: " + string.Join(", ", missing));
+            var message = "Missing required build tools: " + string.Join(", ", missing);
+            Console.WriteLine($"::error::{message}");
+            throw new InvalidOperationException(message);
         }
 
         context.Summary.KeyValue("Build", "Configuration", buildOptions.Value.Configuration);

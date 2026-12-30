@@ -1,16 +1,25 @@
-![pyRevit: Rapid Application Development (RAD) Environment for Autodesk Revit](docs/static/pyRevitBanner.svg)
+![An Arch BIM Tools: Architectural documentation and BIM coordination for Autodesk Revit](docs/static/AnArchBanner.svg)
+
+# An Arch BIM Tools
+
+**An Arch BIM Tools** is a personalized fork of [pyRevit](https://github.com/pyrevitlabs/pyRevit), tailored for architectural documentation in Autodesk Revit (first target: **Revit 2025**) and coordination with structural, MEP and interior disciplines. It adds an **An Arch** ribbon tab and a Vietnamese architecture-first tool roadmap on top of the pyRevit engine. See [AN-ARCH.md](AN-ARCH.md) for the brand, licence attribution and rebrand strategy.
+
+> Based on pyRevit, copyright (c) 2014-2026 Ehsan Iran-Nejad (pyrevitlabs.io), distributed under the GNU General Public License v3.0. An Arch BIM Tools is an independent project and is not affiliated with or endorsed by Autodesk.
+
+---
+
 
 &nbsp;
 
-[![GitHub issues](https://img.shields.io/github/issues/pyrevitlabs/pyRevit.svg?style=for-the-badge)](https://github.com/pyrevitlabs/pyRevit/issues)
-[![GitHub forks](https://img.shields.io/github/forks/pyrevitlabs/pyRevit.svg?style=for-the-badge)](https://github.com/pyrevitlabs/pyRevit/network)
-[![GitHub stars](https://img.shields.io/github/stars/pyrevitlabs/pyRevit.svg?style=for-the-badge&colorB=red)](https://github.com/pyrevitlabs/pyRevit/stargazers)
+[![GitHub issues](https://img.shields.io/github/issues/hyhydro-dotcom/an-arch-bim-tools.svg?style=for-the-badge)](https://github.com/hyhydro-dotcom/an-arch-bim-tools/issues)
+[![GitHub forks](https://img.shields.io/github/forks/hyhydro-dotcom/an-arch-bim-tools.svg?style=for-the-badge)](https://github.com/hyhydro-dotcom/an-arch-bim-tools/network)
+[![GitHub stars](https://img.shields.io/github/stars/hyhydro-dotcom/an-arch-bim-tools.svg?style=for-the-badge&colorB=red)](https://github.com/hyhydro-dotcom/an-arch-bim-tools/stargazers)
 [![License: GPL v3](https://img.shields.io/badge/License-GPL%20v3-blue.svg?style=for-the-badge)](http://www.gnu.org/licenses/gpl-3.0)
 [![made with love in portland](https://img.shields.io/badge/%3C%2F%3E%20with%20%3C3-Portland%2C%20OR-green.svg?style=for-the-badge)](https://en.wikipedia.org/wiki/Portland,_Oregon)
 
 &nbsp;
 
-pyRevit helps you quickly sketch out your automation and addon ideas, in whichever language that you are most comfortable with, inside the Revit environment and using its APIs. It also ships with an extensive set of powerful tools that showcase its capabilities as a development environment. Download and install pyRevit, launch Revit, and note the new pyRevit tab that includes these tools. pyRevit also ships with a handy CLI utility for customized configuration and deployment of your tools, and a telemetry server to monitor pyRevit usage across your teams.
+pyRevit helps you quickly sketch out your automation and addon ideas, in whichever language that you are most comfortable with, inside the Revit environment and using its APIs. It also ships with an extensive set of powerful tools that showcase its capabilities as a development environment. Download and install pyRevit, launch Revit, and note the pyRevit tab that includes these tools, plus the An Arch tab. pyRevit also ships with a handy CLI utility for customized configuration and deployment of your tools, and a telemetry server to monitor pyRevit usage across your teams.
 
 
 
@@ -55,7 +64,7 @@ pyRevit helps you quickly sketch out your automation and addon ideas, in whichev
 
 # Dealing with Issues
 
-Check the list of [Currently Open](https://github.com/pyrevitlabs/pyRevit/issues) and [Previously Reported Issues](https://github.com/pyrevitlabs/pyRevit/issues?q=is%3Aissue+is%3Aclosed) for anything similar to yours.
+Check the list of [Currently Open](https://github.com/hyhydro-dotcom/an-arch-bim-tools/issues) and [Previously Reported Issues](https://github.com/hyhydro-dotcom/an-arch-bim-tools/issues?q=is%3Aissue+is%3Aclosed) for anything similar to yours.
 
 - [Help](docs/help/index.md): installation issues and other common problems
 - [Reporting issues](docs/help/reporting-issues.md): what to include in a bug report

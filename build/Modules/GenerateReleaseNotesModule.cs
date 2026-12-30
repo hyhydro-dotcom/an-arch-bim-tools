@@ -45,25 +45,15 @@ public sealed class GenerateReleaseNotesModule : Module<string>
         var baseUrl = VersionHelper.GetReleaseDownloadBaseUrl(versionInfo.BuildVersionUrlSafe);
         builder.AppendLine("# Downloads");
         builder.AppendLine(":small_blue_diamond: See **Assets** section below for all download options");
-        builder.AppendLine("### pyRevit");
+        builder.AppendLine("### An Arch BIM Tools");
 
-        AppendDownloadLink(builder, "pyRevit", versionInfo.InstallVersion, baseUrl, PyRevitPaths.PyRevitInstallerName);
         AppendDownloadLink(
             builder,
-            "pyRevit",
+            "An Arch BIM Tools",
             versionInfo.InstallVersion,
             baseUrl,
-            PyRevitPaths.PyRevitAdminInstallerName,
-            " - Admin / All Users / %PROGRAMDATA%");
-
-        builder.AppendLine("### pyRevit CLI (Command line utility)");
-        AppendDownloadLink(
-            builder,
-            "pyRevit CLI",
-            versionInfo.InstallVersion,
-            baseUrl,
-            PyRevitPaths.PyRevitCliAdminInstallerName,
-            " - Admin / System %PATH%");
+            PyRevitPaths.PyRevitInstallerName,
+            " - Per-user install, no administrator rights required");
     }
 
     private static void AppendDownloadLink(

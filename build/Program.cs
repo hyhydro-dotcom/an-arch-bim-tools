@@ -1,3 +1,4 @@
+#pragma warning disable ConsoleUse // GitHub Actions workflow commands (::error::/::warning::) must go to stdout directly; the pipeline logger would prefix them and annotations would not register.
 using Build.Helpers;
 using Build.Modules;
 using Build.Options;
@@ -36,7 +37,16 @@ builder.Services.AddOptions<TestSigningOptions>().Bind(builder.Configuration.Get
 builder.Services.Configure<TestSigningOptions>(options => options.Local = modes.SignsWithLocalCertificate);
 builder.Services.AddOptions<PublishOptions>().Bind(builder.Configuration.GetSection("Publish"));
 
-builder.Services.Configure<BuildOptions>(options => options.RequireInstallerTooling = modes.Packages);
+// On GitHub Actions a plain `ci` run also packs the per-user An Arch installer and
+// stages it into bin/, so the unsigned-bin artifact carries the full installer even
+// though the upstream release workflow only runs on pyrevitlabs/pyRevit. Local `ci`
+// runs are unchanged and do not require Inno Setup.
+var packInstallerInCi = modes.Ci
+    && !modes.Packages
+    && !modes.SignsTestBinaries
+    && string.Equals(Environment.GetEnvironmentVariable("GITHUB_ACTIONS"), "true", StringComparison.OrdinalIgnoreCase);
+
+builder.Services.Configure<BuildOptions>(options => options.RequireInstallerTooling = modes.Packages || packInstallerInCi);
 
 if (modes.Release)
 {
@@ -69,12 +79,22 @@ if (modes.Ci)
     builder.Services.AddModule<BinCompleteModule>();
 }
 
+if (packInstallerInCi)
+{
+    builder.Services.AddModule<RejectTestSignedBinariesModule>();
+    builder.Services.AddModule<RestoreStampedMetadataModule>();
+    builder.Services.AddModule<BuildInstallersModule>();
+    builder.Services.AddModule<StageInstallerInBinModule>();
+    builder.Services.AddModule<PublishInstallerToCiReleaseModule>();
+}
+
 if (modes.Packages)
 {
     builder.Services.AddModule<RejectTestSignedBinariesModule>();
     builder.Services.AddModule<RestoreStampedMetadataModule>();
     builder.Services.AddModule<BuildInstallersModule>();
-    builder.Services.AddModule<BuildChocoModule>();
+    // No Chocolatey packages: they wrap the signed admin installer, which An Arch
+    // does not ship (per-user, no-admin delivery only).
     builder.Services.AddModule<StageStandaloneDoctorModule>();
 }
 
@@ -82,7 +102,7 @@ if (modes.Sign || modes.Publish)
 {
     builder.Services.AddModule<SignBinariesModule>();
     builder.Services.AddModule<SignDistInstallersModule>();
-    builder.Services.AddModule<SignChocoPackageModule>();
+    // No Chocolatey signing: An Arch ships no .nupkg (see pack above).
 }
 
 if (modes.SignsTestBinaries)
@@ -121,4 +141,20 @@ if (modes.Notify)
     builder.Services.AddModule<NotifyIssuesModule>();
 }
 
-await builder.Build().RunAsync();
+try
+{
+    await builder.Build().RunAsync();
+}
+catch (Exception exception)
+{
+    var detail = exception.ToString();
+    if (detail.Length > 3500)
+    {
+        detail = detail[..3500];
+    }
+
+    Console.WriteLine(
+        "::error::Pipeline failed: "
+        + detail.Replace("%", "%25").Replace("\r", "%0D").Replace("\n", "%0A"));
+    throw;
+}

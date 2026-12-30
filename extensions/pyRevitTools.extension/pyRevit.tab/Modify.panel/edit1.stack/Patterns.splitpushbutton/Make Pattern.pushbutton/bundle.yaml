@@ -20,6 +20,7 @@ title:
   pt_br: |-
     Criar
     Padrão
+  vi: "Tạo\nPattern"
 tooltip:
   en_us: >-
     Draw your pattern tile in a detail view using detail lines, curves, circles or ellipses, or even filled regions
@@ -87,3 +88,4 @@ tooltip:
     
     
     TRUQUE: Você pode converter tipos de padrão existentes selecionando apenas uma região preenchida e criar o tipo de padrão oposto (região preenchida de desenho selecionada
+  vi: "Vẽ ô pattern của bạn trong detail view bằng detail line, đường cong, đường tròn hoặc ellipse, hoặc thậm chí filled region\nChọn các đường và đường cong của pattern rồi chạy công cụ này. Đặt tên cho pattern và nhấn \"Create Pattern\". Công cụ yêu cầu bạn chọn các góc biên của pattern. Công cụ sẽ xử lý các đường đầu vào, xấp xỉ các đường cong và spline bằng các đường nhỏ hơn, tìm các góc tốt nhất cho các đường này và tạo pattern. Nó cũng đọc các pattern từ các filled region đã chọn và sẽ kết hợp với các detail line đã chọn\n\nTIP: Bạn có thể xuất các pattern hiện có nếu không có đường nào được chọn\n\nTRICK: Bạn có thể chuyển đổi các Type pattern hiện có bằng cách chỉ chọn một filled region và tạo Type pattern đối ngược (filled region drafting đã chọn"

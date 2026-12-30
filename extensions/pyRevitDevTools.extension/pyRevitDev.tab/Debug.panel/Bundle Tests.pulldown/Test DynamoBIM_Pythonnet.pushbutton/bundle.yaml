@@ -1,5 +1,9 @@
-title: Test DynamoBIM 
-tooltip: Balloon test for DynamoBIM, Shift + Click to Test Script set to Auto Execute, add your scripts to the trusted locations or disable the warning in the settings.
+title:
+  en_us: "Test DynamoBIM"
+  vi: "Kiểm tra DynamoBIM"
+tooltip:
+  en_us: "Balloon test for DynamoBIM, Shift + Click to Test Script set to Auto Execute, add your scripts to the trusted locations or disable the warning in the settings."
+  vi: "Kiểm tra thực tế cho DynamoBIM, Shift + Click để kiểm tra script đặt ở Auto Execute, hãy thêm script của bạn vào các vị trí tin cậy hoặc tắt cảnh báo trong cài đặt."
 author: "{{author}}"
 highlight: new
 min_revit_version: '2027'

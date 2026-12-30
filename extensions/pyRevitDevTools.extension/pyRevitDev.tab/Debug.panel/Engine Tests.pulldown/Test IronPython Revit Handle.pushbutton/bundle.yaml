@@ -1,3 +1,7 @@
-title: Test IronPython Revit Handle
-tooltip: Verify the UIApplication host handle contract under IronPython.
+title:
+  en_us: "Test IronPython Revit Handle"
+  vi: "Kiểm tra IronPython Revit Handle"
+tooltip:
+  en_us: "Verify the UIApplication host handle contract under IronPython."
+  vi: "Xác minh hợp đồng host handle của UIApplication trong IronPython."
 context: zero-doc

@@ -13,6 +13,7 @@ title:
     Verschieben des Fenstertitels
   pt_br: |-
     Mover Título da Viewport
+  vi: "Di chuyển nhãn Viewport"
 
 tooltip:
   en_us: |-
@@ -47,6 +48,7 @@ tooltip:
     Move o título da viewport para uma posição precisa na folha.
     Primeiro selecione o ponto onde deseja posicionar o título e depois selecione a viewport.
     A viewport permanece no lugar; somente o título é movido.
+  vi: "Di chuyển nhãn Viewport đến một vị trí chính xác trên Sheet.\nTrước tiên chọn một điểm nơi bạn muốn đặt nhãn, sau đó chọn Viewport.\nNhãn được di chuyển đến điểm đó trong khi Viewport vẫn giữ nguyên vị trí."
 
 authors:
   - Tim Hevel

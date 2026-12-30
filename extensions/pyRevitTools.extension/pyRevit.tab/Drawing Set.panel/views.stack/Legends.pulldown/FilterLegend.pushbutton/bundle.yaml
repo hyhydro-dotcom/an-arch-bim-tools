@@ -67,6 +67,7 @@ tooltip:
 
     Clique mantendo a tecla Shift pressionada:
     Configurar o tipo de texto, o tamanho das linhas e colunas, a ordenação e se as legendas criadas serão abertas.
+  vi: "Tạo một Legend View cho mỗi View hoặc View Template đã chọn, liệt kê các Filter đồ họa và quy tắc Parameter của nó.\n\nShift-click:\nCấu hình Type chữ của Legend, kích thước hàng và cột, cách sắp xếp, và việc có mở các Legend đã tạo hay không."
 
 context: doc-project
 author: wurschdhaud

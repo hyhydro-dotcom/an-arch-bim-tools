@@ -1,7 +1,9 @@
-title: Run Agent Tests (CPython)
-tooltip: >-
-  Run the agent runtime end-to-end tests from a CPython command, which also
-  checks that a CPython command survives nested agent runs.
+title:
+  en_us: "Run Agent Tests (CPython)"
+  vi: "Chạy kiểm tra Agent (CPython)"
+tooltip:
+  en_us: "Run the agent runtime end-to-end tests from a CPython command, which also checks that a CPython command survives nested agent runs."
+  vi: "Chạy các kiểm tra đầu-cuối (end-to-end) của runtime agent từ một lệnh CPython, đồng thời kiểm tra rằng một lệnh CPython vẫn tồn tại được qua các lần chạy agent lồng nhau."
 context: zero-doc
 engine:
   clean: true

@@ -1,5 +1,6 @@
-title: Print Selection & View
-tooltip: >-
-  Test context menu - this item has no context, so it is always in the menu.
-
-  Prints the active view and the selected elements.
+title:
+  en_us: "Print Selection & View"
+  vi: "In Selection & View"
+tooltip:
+  en_us: "Test context menu - this item has no context, so it is always in the menu.\nPrints the active view and the selected elements."
+  vi: "Kiểm tra menu ngữ cảnh - mục này không có ngữ cảnh, nên luôn xuất hiện trong menu.\nIn View đang hoạt động và các phần tử đã chọn."

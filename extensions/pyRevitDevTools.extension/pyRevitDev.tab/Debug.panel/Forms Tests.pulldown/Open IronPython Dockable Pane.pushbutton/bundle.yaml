@@ -1,3 +1,7 @@
-title: Open IronPython Dockable Pane
-tooltip: Open the DevTools dockable pane registered by the IronPython startup script.
+title:
+  en_us: "Open IronPython Dockable Pane"
+  vi: "Mở Dockable Pane IronPython"
+tooltip:
+  en_us: "Open the DevTools dockable pane registered by the IronPython startup script."
+  vi: "Mở dockable pane DevTools được đăng ký bởi script khởi động IronPython."
 context: zero-doc

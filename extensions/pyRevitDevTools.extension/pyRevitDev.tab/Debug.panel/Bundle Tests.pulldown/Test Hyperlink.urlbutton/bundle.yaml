@@ -1,5 +1,9 @@
-title: Test Hyperlink (Custom Title)
-tooltip: Test Hyperlink Tooltip
+title:
+  en_us: "Test Hyperlink (Custom Title)"
+  vi: "Kiểm tra siêu liên kết (Tiêu đề tùy chỉnh)"
+tooltip:
+  en_us: "Test Hyperlink Tooltip"
+  vi: "Tooltip kiểm tra siêu liên kết"
 author: "{{author}}"
 highlight: new
 hyperlink: "https://icons8.com/"

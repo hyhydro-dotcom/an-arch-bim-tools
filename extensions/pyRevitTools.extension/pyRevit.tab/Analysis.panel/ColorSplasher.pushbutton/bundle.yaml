@@ -20,6 +20,7 @@ title:
     Color
     
     Splasher
+  vi: "Color\nSplasher"
 tooltip:
   en_us: >-
     Color Splasher allows you to color the elements of the active view according to their parameter values. It also allows the creation of a legend or a list of view filters.
@@ -82,6 +83,7 @@ tooltip:
     Veja o acordo de licença não comercial específico para Nonica no script Refatorado, pyRevit-ado e adicionada 
     
     versão de Criação de Filtros de Vista por Jean-Marc Couffin, Dezembro 2023, Outubro 2025
+  vi: "Color Splasher cho phép bạn tô màu các phần tử trong View đang hoạt động theo giá trị Parameter của chúng. Công cụ cũng cho phép tạo legend hoặc danh sách Filter của View.\nDựa trên ColorSplasher của BIMOne - Giấy phép MIT - 2021 BIM One Inc.\nBản Dynamo đầu tiên - bản Python tháng 12 năm 2023: Nonica của Estudio Alonso Candau SLP - Jaime Alonso Candau - Xem thỏa thuận cấp phép phi thương mại riêng cho Nonica trong script\nBản refactor, chuyển sang pyRevit và bổ sung tính năng tạo View Filter bởi Jean-Marc Couffin, tháng 12 năm 2023, tháng 10 năm 2025"
 author: BIMOne Inc.(2021), Nonica (Jaime Alonso Candau - 2023), BIMOne Inc. (Jean-Marc Couffin - 2023-2025)
 context:
   - doc-project

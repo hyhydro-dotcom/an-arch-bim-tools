@@ -1,0 +1,13 @@
+{
+    "builtin": "True",
+    "default_enabled": "True",
+    "type": "extension",
+    "rocket_mode_compatible": "True",
+    "name": "AnArch",
+    "description": "An Arch BIM Tools: architectural documentation and BIM coordination tools for Autodesk Revit",
+    "author": "An Arch",
+    "url": "https://github.com/hyhydro-dotcom/an-arch-bim-tools.git",
+    "website": "https://github.com/hyhydro-dotcom/an-arch-bim-tools",
+    "image": "",
+    "dependencies": []
+}

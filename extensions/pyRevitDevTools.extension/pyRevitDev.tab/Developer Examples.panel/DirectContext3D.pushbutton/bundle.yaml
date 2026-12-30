@@ -1,4 +1,6 @@
-title: "Test\nDirectContext3D"
+title:
+  en_us: "Test\nDirectContext3D"
+  vi: "Kiểm tra\nDirectContext3D"
 tooltip:
 author: Tamás Déri
 engine:

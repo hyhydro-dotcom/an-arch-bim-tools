@@ -1,4 +1,6 @@
-tooltip: Open JSON Formatter website
+tooltip:
+  en_us: "Open JSON Formatter website"
+  vi: "Mở trang web JSON Formatter"
 author: "{{author}}"
 hyperlink: "https://jsoneditoronline.org/"
 context: zero-doc

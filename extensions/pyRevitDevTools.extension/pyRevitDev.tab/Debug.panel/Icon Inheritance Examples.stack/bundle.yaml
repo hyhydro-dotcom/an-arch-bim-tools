@@ -1,5 +1,9 @@
-title: Icon Inheritance
-tooltip: Examples for inherited pulldown icons and large icon opt-in in compact stack layouts.
+title:
+  en_us: "Icon Inheritance"
+  vi: "Kế thừa Icon"
+tooltip:
+  en_us: "Examples for inherited pulldown icons and large icon opt-in in compact stack layouts."
+  vi: "Ví dụ về icon pulldown kế thừa và lựa chọn icon lớn trong bố cục stack nhỏ gọn."
 layout:
   - Icon Size
   - Inheritance Off

@@ -7,6 +7,7 @@ title:
   es_es: Purga profunda
   de_de: Tiefenbereinigung
   pt_br: Limpeza Profunda
+  vi: "Deep Purge"
 tooltip:
   en_us: |-
     Find line styles, line patterns, fill patterns and shared parameters that nothing in the model uses, then delete the ones you pick.
@@ -42,5 +43,6 @@ tooltip:
     Encontra estilos de linha, padrões de linha, padrões de preenchimento e parâmetros compartilhados que nada usa no modelo e exclui os que você escolher.
 
     Cada item é primeiro excluído em teste e revertido. Só são oferecidos os itens cuja exclusão não altera mais nada. Padrões usados apenas em substituições gráficas de elementos individuais podem não ser detectados, então revise a lista antes de limpar.
+  vi: "Tìm các line style, line pattern, fill pattern và shared Parameter mà không có gì trong mô hình sử dụng, rồi xóa những mục bạn chọn.\n\nMỗi mục được xóa thử và hoàn tác trước. Chỉ những mục mà việc loại bỏ không làm thay đổi bất cứ thứ gì khác mới được đề xuất. Các pattern chỉ được sử dụng bởi ghi đè đồ họa của từng phần tử riêng lẻ có thể không được phát hiện, vì vậy hãy xem lại danh sách trước khi purge.\n\nTrong mô hình workshared, Revit giữ các mục nó kiểm tra, và các phần tử sử dụng chúng như title block, Schedule hoặc dầm, ở trạng thái checked out cho bạn trong mỗi lượt. Công cụ sẽ hỏi trước khi kiểm tra. Để giải phóng chúng, hãy đồng bộ với Central và relinquish tất cả, hoặc chọn Relinquish khi Revit hỏi lúc đóng mô hình."
 context:
   - doc-project

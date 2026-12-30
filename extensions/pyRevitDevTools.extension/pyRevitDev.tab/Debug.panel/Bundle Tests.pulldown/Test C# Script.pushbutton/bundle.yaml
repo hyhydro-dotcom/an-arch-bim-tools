@@ -1,5 +1,9 @@
-title: Test C# Script (Custom Title)
-tooltip: Test C# Script Tooltip
+title:
+  en_us: "Test C# Script (Custom Title)"
+  vi: "Kiểm tra script C# (Tiêu đề tùy chỉnh)"
+tooltip:
+  en_us: "Test C# Script Tooltip"
+  vi: "Tooltip kiểm tra script C#"
 author: "{{author}}"
 highlight: new
 modules:

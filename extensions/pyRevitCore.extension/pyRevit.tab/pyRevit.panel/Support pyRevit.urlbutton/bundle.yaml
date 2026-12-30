@@ -2,7 +2,9 @@ title:
   en_us: |-
     Support
     pyRevit
+  vi: "Hỗ trợ\npyRevit"
 tooltip:
   en_us: pyRevit is an open-source extension for Autodesk Revit that enhances its functionality and productivity. It is alive thanks to your contributions, both financial and through code. Support us and donate through this link.
+  vi: "pyRevit là tiện ích mở rộng mã nguồn mở cho Autodesk Revit, giúp nâng cao chức năng và năng suất. Nó tồn tại nhờ đóng góp của bạn, cả về tài chính lẫn mã nguồn. Hãy hỗ trợ chúng tôi và quyên góp qua liên kết này."
 hyperlink: "https://opencollective.com/pyrevitlabs/tiers"
 context: zero-doc

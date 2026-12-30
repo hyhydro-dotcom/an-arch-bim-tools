@@ -1,5 +1,9 @@
-title: Test VB Script (Custom Title)
-tooltip: Test VB Script Tooltip
+title:
+  en_us: "Test VB Script (Custom Title)"
+  vi: "Kiểm tra script VB (Tiêu đề tùy chỉnh)"
+tooltip:
+  en_us: "Test VB Script Tooltip"
+  vi: "Tooltip kiểm tra script VB"
 author: "{{author}}"
 highlight: new
 context:

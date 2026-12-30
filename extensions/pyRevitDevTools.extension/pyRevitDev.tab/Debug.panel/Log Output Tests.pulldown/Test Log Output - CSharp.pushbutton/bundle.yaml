@@ -1,6 +1,7 @@
-title: Test Log Output - C#
-tooltip: >-
-  Output regression test for the CLR engine (also covers VB.NET). The window
-  must show every numbered line. CLR command exceptions surface through a Revit
-  dialog rather than the output window, so there is no traceback check here.
+title:
+  en_us: "Test Log Output - C#"
+  vi: "Kiểm tra Log Output - C#"
+tooltip:
+  en_us: "Output regression test for the CLR engine (also covers VB.NET). The window must show every numbered line. CLR command exceptions surface through a Revit dialog rather than the output window, so there is no traceback check here."
+  vi: "Kiểm tra hồi quy output cho engine CLR (cũng bao phủ VB.NET). Cửa sổ phải hiển thị mọi dòng được đánh số. Các exception của lệnh CLR xuất hiện qua hộp thoại Revit thay vì cửa sổ output, vì vậy ở đây không kiểm tra traceback."
 context: zero-doc

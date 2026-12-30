@@ -1,5 +1,9 @@
-title: Test Ruby (Custom Title)
-tooltip: Test Ruby Tooltip
+title:
+  en_us: "Test Ruby (Custom Title)"
+  vi: "Kiểm tra Ruby (Tiêu đề tùy chỉnh)"
+tooltip:
+  en_us: "Test Ruby Tooltip"
+  vi: "Tooltip kiểm tra Ruby"
 author: "{{author}}"
 highlight: new
 context:

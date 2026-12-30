@@ -7,6 +7,7 @@ title:
   es_es: Aislar
   de_de: Isolieren
   pt_br: Isolar
+  vi: "Isolate"
 tooltip:
   en_us: |-
     Choose a favorite category, or Room Tags, Model Groups, Painted Elements or Model Elements, and temporarily isolate those elements in the active view. Room Tags includes the rooms, Model Groups includes the group members, and an isolate that is already active is reset first.
@@ -48,6 +49,7 @@ tooltip:
 
     Clique mantendo a tecla Shift pressionada:
     Escolher as categorias favoritas entre todas as categorias do projeto. O botão Selecionar usa a mesma lista.
+  vi: "Chọn một category yêu thích, hoặc Room Tags, Model Groups, Painted Elements hay Model Elements, và tạm thời cô lập (isolate) các phần tử đó trong View đang hoạt động. Room Tags bao gồm các phòng (room), Model Groups bao gồm các thành viên group, và một isolate đang hoạt động sẽ được đặt lại trước.\n\nShift-click:\nChọn các category yêu thích từ mọi category của dự án. Nút Pick sử dụng cùng danh sách này."
 context:
   not_any:
     - active-schedule

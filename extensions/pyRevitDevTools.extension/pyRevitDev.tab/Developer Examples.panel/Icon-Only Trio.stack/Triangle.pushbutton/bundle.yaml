@@ -1,2 +1,6 @@
-title: Triangle
-tooltip: Triangle button of an icon-only stack. The title is not shown, so the tooltip names it.
+title:
+  en_us: "Triangle"
+  vi: "Hình tam giác"
+tooltip:
+  en_us: "Triangle button of an icon-only stack. The title is not shown, so the tooltip names it."
+  vi: "Nút hình tam giác của một stack chỉ có icon. Tiêu đề không được hiển thị, nên tooltip sẽ nêu tên nút."

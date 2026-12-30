@@ -7,6 +7,7 @@ title:
   es_es: Alternar burbujas de cuadrícula por dirección
   de_de: Rasterlinien-Symbole nach Richtung umschalten
   pt_br: Alternar Bolhas de Eixo por Direção
+  vi: "Bật/tắt Grid bubble theo hướng"
 tooltip:
   en_us: >-
     Toggle grid bubbles in the active view by direction. 
@@ -51,6 +52,7 @@ tooltip:
     serão afetados; caso contrário, apenas os eixos selecionados serão afetados.
     
     Funciona tanto em plantas de piso, forro, estruturais e de área quanto em vistas de corte/elevação.
+  vi: "Bật/tắt các Grid bubble trong View hiện hành theo hướng. \nNếu chạy lệnh mà chưa chọn Grid trước, tất cả Grid trong View hiện hành sẽ bị ảnh hưởng, ngược lại chỉ các Grid đã chọn mới bị ảnh hưởng.\nHoạt động trong mặt bằng sàn, mặt bằng trần, mặt bằng kết cấu và mặt bằng diện tích, cũng như các View mặt cắt/mặt đứng."
 author: Mohamed Asli
 context:
   all:

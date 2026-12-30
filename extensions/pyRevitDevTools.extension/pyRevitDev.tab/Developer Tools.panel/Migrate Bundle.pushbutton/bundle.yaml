@@ -1,10 +1,9 @@
-title: |
-    Migrate
-    Bundle
-tooltip: |
-  Scan an extension folder and copy script metadata (__title__, __author__, etc.)
-  into each bundle's bundle.yaml so you can disable inline script metadata reads
-  for faster startup. Choose merge policy and optional script cleanup.
+title:
+  en_us: "Migrate\nBundle\n"
+  vi: "Chuyển đổi\nBundle\n"
+tooltip:
+  en_us: "Scan an extension folder and copy script metadata (__title__, __author__, etc.)\ninto each bundle's bundle.yaml so you can disable inline script metadata reads\nfor faster startup. Choose merge policy and optional script cleanup.\n"
+  vi: "Quét thư mục extension và sao chép metadata của script (__title__, __author__, v.v.)\nvào bundle.yaml của từng bundle để bạn có thể tắt việc đọc metadata inline trong script\nnhằm khởi động nhanh hơn. Chọn chính sách hợp nhất và tùy chọn dọn dẹp script.\n"
 context: zero-doc
 authors:
   - Roman Golev

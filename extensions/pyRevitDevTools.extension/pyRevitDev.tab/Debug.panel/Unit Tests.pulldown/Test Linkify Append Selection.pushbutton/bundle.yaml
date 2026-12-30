@@ -1,8 +1,8 @@
-title: Test Linkify Append Selection
-tooltip: >-
-  Manual test for output.linkify() ctrl+click append-to-selection. Select a few
-  elements (all model elements are used when nothing is selected), run the
-  button, then use the printed links: plain click replaces the selection,
-  ctrl+click adds the element to the current selection.
+title:
+  en_us: "Test Linkify Append Selection"
+  vi: "Kiểm tra Linkify Thêm vào Selection"
+tooltip:
+  en_us: "Manual test for output.linkify() ctrl+click append-to-selection. Select a few elements (all model elements are used when nothing is selected), run the button, then use the printed links: plain click replaces the selection, ctrl+click adds the element to the current selection."
+  vi: "Kiểm tra thủ công cho output.linkify() với ctrl+click để thêm vào Selection. Chọn một vài element (mọi element của model sẽ được dùng khi không có gì được chọn), chạy nút này, rồi sử dụng các liên kết được in ra: click thường sẽ thay thế Selection, ctrl+click sẽ thêm element vào Selection hiện tại."
 context: doc-project
 inherit_icon: false

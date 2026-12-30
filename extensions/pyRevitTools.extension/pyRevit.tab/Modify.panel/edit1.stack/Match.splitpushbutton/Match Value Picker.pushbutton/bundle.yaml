@@ -7,6 +7,7 @@ title:
   es_es: Selector de valores (Igualar)
   de_de: Wert übernehmen (Picker)
   pt_br: Seletor de valor (Correspondência)
+  vi: "Chọn giá trị Match"
 
 tooltip:
   en_us: >-
@@ -43,6 +44,7 @@ tooltip:
     Selecione um valor de um elemento e aplique a outros.
     Funciona como um conta-gotas para valores de parâmetros.
     Requer um filtro "igual a" ativo na vista atual. Sem isso, nada acontecerá.
+  vi: "Chọn một giá trị từ một phần tử và áp dụng cho các phần tử khác. Hoạt động như ống hút màu (eyedropper) đối với giá trị Parameter. Yêu cầu một Filter \"equals\" đang hoạt động trong View hiện tại. Không có Filter đó, sẽ không có gì xảy ra."
 
 author: wurschdhaud
 context: doc-project

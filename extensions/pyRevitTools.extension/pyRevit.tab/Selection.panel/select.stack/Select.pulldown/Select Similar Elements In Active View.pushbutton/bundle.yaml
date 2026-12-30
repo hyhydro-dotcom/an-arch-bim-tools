@@ -7,6 +7,7 @@ title:
   es_es: Seleccionar elementos similares en la vista activa ●
   de_de: Ähnliche Elemente in der aktiven Ansicht auswählen ●
   pt_br: Selecionar Elementos Similares na Vista Ativa ●
+  vi: "Chọn phần tử tương tự trong View đang hoạt động ●"
 tooltip:
   en_us: |-
     Select all elements in the active view that belong to a category of the selected elements.
@@ -48,4 +49,5 @@ tooltip:
 
     Clique mantendo a tecla Shift pressionada:
     Pesquisar em todo o projeto em vez de apenas na vista ativa.
+  vi: "Chọn mọi phần tử trong View đang hoạt động thuộc một category của các phần tử đã chọn.\n\nShift-click:\nTìm trong toàn bộ dự án thay vì View đang hoạt động."
 context: selection

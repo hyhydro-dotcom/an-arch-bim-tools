@@ -13,6 +13,7 @@ title:
     Öffne referenzierte Ansichten
   pt_br: |-
     Abrir Vistas de Referência
+  vi: "Mở View tham chiếu"
 tooltip:
   en_us: |-
     List all view that are referring the selected viewports or active view
@@ -29,4 +30,5 @@ tooltip:
     Achtung: Die Ausführung dieses Befehls kann sehr lange dauern und kann nicht unterbrochen werden!
   pt_br: |-
     Listar todas as vistas que estão referenciando as viewports selecionadas ou a vista ativa
+  vi: "Liệt kê tất cả View đang tham chiếu đến các Viewport đã chọn hoặc View đang hoạt động"
 context: doc-project

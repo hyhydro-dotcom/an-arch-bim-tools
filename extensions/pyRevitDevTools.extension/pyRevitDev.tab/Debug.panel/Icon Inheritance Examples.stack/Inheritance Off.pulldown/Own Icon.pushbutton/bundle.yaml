@@ -1,2 +1,6 @@
-title: Own Icon
-tooltip: This child keeps its own icon even though parent inheritance is disabled.
+title:
+  en_us: "Own Icon"
+  vi: "Icon riêng"
+tooltip:
+  en_us: "This child keeps its own icon even though parent inheritance is disabled."
+  vi: "Nút con này giữ icon riêng của mình ngay cả khi tính năng kế thừa từ nút cha bị tắt."

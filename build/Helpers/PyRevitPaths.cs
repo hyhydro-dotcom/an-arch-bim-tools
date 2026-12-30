@@ -83,7 +83,7 @@ public static class PyRevitPaths
     ];
     public static string VerifyLibGit2Script => Path.Combine(ReleasePath, "Verify-LibGit2NativeDll.ps1");
 
-    public static string PyRevitInnoProductCode => "f2a3da53-6f34-41d5-abbd-389ffa7f4d5f";
+    public static string PyRevitInnoProductCode => "95da05d6-ed2b-4779-8ad2-38e73f6ce9c2";
     public static string PyRevitCliInnoProductCode => "9557b432-cf79-4ece-91cf-b8f996c88b47";
     public static string PyRevitCliUpgradeCode => "618520c4-0c3a-4e8d-8e8a-b74db3f3592b";
     public static string WipVersionExtension => "-wip";
@@ -96,7 +96,7 @@ public static class PyRevitPaths
     public static string PyRevitCliMsiProps => Path.Combine(ReleasePath, "pyrevit-cli.props");
     public static string PyRevitCliMsiProject => Path.Combine(ReleasePath, "pyrevit-cli.wixproj");
 
-    public static string PyRevitInstallerName => "pyRevit_{0}_signed";
+    public static string PyRevitInstallerName => "AnArchBIMTools_{0}";
     public static string PyRevitAdminInstallerName => "pyRevit_{0}_admin_signed";
     public static string PyRevitCliInstallerName => "pyRevit_CLI_{0}_signed";
     public static string PyRevitCliAdminInstallerName => "pyRevit_CLI_{0}_admin_signed";
@@ -132,12 +132,13 @@ public static class PyRevitPaths
         PyRevitCliAdminInstallerScript,
     ];
 
+    // An Arch ships exactly one installer: the per-user, no-admin An Arch BIM Tools
+    // installer (release/pyrevit.iss). The upstream admin/CLI installer scripts stay
+    // in the tree for reference but are never built, so no artifact can ask for
+    // administrator rights or install a second, pyRevit-branded product.
     public static IReadOnlyList<string> InstallerScripts =>
     [
         PyRevitInstallerScript,
-        PyRevitCliInstallerScript,
-        PyRevitAdminInstallerScript,
-        PyRevitCliAdminInstallerScript,
     ];
 
     public static IReadOnlyList<string> StampedReleaseMetadataFiles =>
@@ -152,8 +153,34 @@ public static class PyRevitPaths
         .. ChocoPackages.Select(package => package.Nuspec),
     ];
 
-    public static string IsccPath =>
-        Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.ProgramFilesX86), "Inno Setup 6", "ISCC.exe");
+    /// <summary>
+    /// Resolves the Inno Setup compiler: <c>ISCC_PATH</c> override, then the standard
+    /// per-machine and per-user install locations, then PATH. Falls back to the classic
+    /// Program Files (x86) location so error messages name the expected path.
+    /// </summary>
+    public static string IsccPath
+    {
+        get
+        {
+            var candidates = new[]
+            {
+                Environment.GetEnvironmentVariable("ISCC_PATH"),
+                Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.ProgramFilesX86), "Inno Setup 6", "ISCC.exe"),
+                Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.ProgramFiles), "Inno Setup 6", "ISCC.exe"),
+                Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "Programs", "Inno Setup 6", "ISCC.exe"),
+                ToolResolutionHelper.ResolveOnPath("ISCC"),
+            };
+            foreach (var candidate in candidates)
+            {
+                if (!string.IsNullOrWhiteSpace(candidate) && File.Exists(candidate))
+                {
+                    return candidate;
+                }
+            }
+
+            return candidates[1]!;
+        }
+    }
 
     public static void Initialize(string? rootOverride = null)
     {

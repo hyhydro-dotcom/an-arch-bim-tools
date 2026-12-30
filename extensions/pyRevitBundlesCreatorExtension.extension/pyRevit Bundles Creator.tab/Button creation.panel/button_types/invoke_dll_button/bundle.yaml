@@ -7,6 +7,7 @@ title:
   es_es: Botón Invoke C# DLL
   de_de: Invoke C# DLL Schaltfläche 
   pt_br: Botão para Invocar Dll C#
+  vi: "Nút gọi DLL C#"
 tooltip:
   en_us: Invoke C# DLL Button
   ko: C# DLL 버튼 실행
@@ -16,6 +17,7 @@ tooltip:
   es_es: Botón Invoke C# DLL
   de_de: Invoke C# DLL Schaltfläche 
   pt_br: Botão para invocar DLL C#
+  vi: "Nút gọi DLL C#"
 context: zero-doc
 assembly: AliTpyRevitConcepts.dll
 command_class:

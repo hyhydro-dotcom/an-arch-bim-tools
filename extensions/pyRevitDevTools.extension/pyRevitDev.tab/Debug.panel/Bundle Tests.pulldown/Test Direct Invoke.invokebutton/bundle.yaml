@@ -1,5 +1,9 @@
-title: Test Direct Invoke (Custom Title)
-tooltip: Test Direct Invoke Tooltip
+title:
+  en_us: "Test Direct Invoke (Custom Title)"
+  vi: "Kiểm tra gọi trực tiếp (Tiêu đề tùy chỉnh)"
+tooltip:
+  en_us: "Test Direct Invoke Tooltip"
+  vi: "Tooltip kiểm tra gọi trực tiếp"
 context: zero-doc
 author: "{{author}}"
 highlight: new

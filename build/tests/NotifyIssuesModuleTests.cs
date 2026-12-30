@@ -128,7 +128,7 @@ public sealed class NotifyIssuesModuleTests
         var path = PyRevitPaths.GitHubReleaseUrlFile;
         var existed = File.Exists(path);
         var previous = existed ? File.ReadAllText(path) : null;
-        const string expected = "https://github.com/pyrevitlabs/pyRevit/releases/tag/v6.5.0.26173%2B1406";
+        const string expected = "https://github.com/hyhydro-dotcom/an-arch-bim-tools/releases/tag/v6.5.0.26173%2B1406";
         try
         {
             File.WriteAllText(path, expected + "\r\n");
