@@ -7,6 +7,7 @@ title:
   es_es: Importar parámetros desde Excel
   de_de: Parameter aus Excel importieren
   pt_br: Importar Parâmetros do Excel
+  vi: "Nhập Parameter từ Excel"
 tooltip:
   en_us: >-
     Imports element parameter values from a previously exported Excel file.
@@ -44,5 +45,6 @@ tooltip:
     O arquivo deve conter IDs de elemento válidos e valores de parâmetros no tipo de unidade configurado. 
     Parâmetros somente leitura e não suportados serão ignorados. O status modificável pelo usuário é ignorado.
     Células em branco são ignoradas e nunca apagam um valor. Um resumo do que foi definido e ignorado é exibido no final.
+  vi: "Nhập giá trị Parameter của phần tử từ file Excel đã xuất trước đó. File phải chứa ID phần tử hợp lệ và giá trị Parameter theo unittype đã cấu hình. Các Parameter chỉ đọc và không được hỗ trợ sẽ bị bỏ qua. Trạng thái có thể sửa bởi người dùng bị bỏ qua. Ô trống bị bỏ qua và không bao giờ xóa giá trị. Bản tóm tắt những gì đã được đặt và bị bỏ qua được hiển thị ở cuối."
 author: wurschdhaud
 min_revit_version: 2022

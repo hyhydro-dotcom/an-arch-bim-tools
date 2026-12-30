@@ -7,6 +7,7 @@ title:
   es_es: Exportar parámetros a Excel ●
   de_de: Parameter nach Excel exportieren ●
   pt_br: Exportar Parâmetros para Excel ●
+  vi: "Xuất Parameter ra Excel ●"
 tooltip:
   en_us: |-
     Export element parameters from schedules to Excel, choosing which parameters to include.
@@ -88,5 +89,6 @@ tooltip:
     - documento - instâncias
     - vista atual
     - seleção
+  vi: "Xuất Parameter của phần tử từ Schedule ra Excel, chọn các Parameter cần bao gồm.\n\nShift-click:\nChọn phạm vi xuất nâng cao: Schedule, Type trong tài liệu, Instance trong tài liệu, View hiện tại, hoặc Selection."
 author: wurschdhaud
 min_revit_version: 2022

@@ -7,6 +7,7 @@ title:
   es_es: Seleccionar todos los objetos del tipo seleccionado ●
   de_de: Alle Objekte des aktuell gewählten Typs auswählen ●
   pt_br: Selecionar Todos os Objetos do Tipo Selecionado ●
+  vi: "Chọn mọi đối tượng cùng Type đã chọn ●"
 tooltip:
   en_us: |-
     Select all elements in the project that have the same type as the selected elements. Lines match by line style.
@@ -48,4 +49,5 @@ tooltip:
 
     Clique mantendo a tecla Shift pressionada:
     Lista também os elementos selecionados na janela de resultados: primeiro os elementos de modelo, depois os elementos próprios de uma vista, agrupados por vista.
+  vi: "Chọn mọi phần tử trong dự án có cùng Type với các phần tử đã chọn. Đường (line) được so khớp theo line style.\n\nShift-click:\nĐồng thời liệt kê các phần tử đã chọn trong cửa sổ output: phần tử mô hình trước, rồi đến phần tử riêng theo View được nhóm theo View sở hữu chúng."
 context: selection

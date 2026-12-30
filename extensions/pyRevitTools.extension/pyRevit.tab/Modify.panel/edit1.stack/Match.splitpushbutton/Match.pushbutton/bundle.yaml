@@ -8,6 +8,7 @@ title:
   es_es: Coincidir
   de_de: Grafische Überschreibung kopieren
   pt_br: Igualar
+  vi: "Match"
 tooltip:
   en_us: |-
     Pick a source element and then destination elements to copy graphic overrides.
@@ -50,3 +51,4 @@ tooltip:
 
     Clique mantendo a tecla Shift pressionada:
     Mostra a janela de Configuração de Igualar
+  vi: "Chọn một phần tử nguồn rồi các phần tử đích để sao chép ghi đè đồ họa (graphic overrides).\n\nShift-click:\nMở cửa sổ cấu hình Match."

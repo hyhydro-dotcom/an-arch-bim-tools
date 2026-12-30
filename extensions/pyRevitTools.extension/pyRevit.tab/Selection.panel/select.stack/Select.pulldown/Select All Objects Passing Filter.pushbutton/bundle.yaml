@@ -7,6 +7,7 @@ title:
   es_es: Seleccionar todos los objetos que pasan el filtro
   de_de: Alle Objekte auswählen, die dem Filter entsprechen
   pt_br: Selecionar Todos os Objetos Que Passam No Filtro
+  vi: "Chọn mọi đối tượng đạt Filter"
 tooltip:
   en_us: |-
     Select the elements that pass any of the view filters you pick. By default the search covers the active view and skips nested family instances.
@@ -48,4 +49,5 @@ tooltip:
 
     Clique mantendo a tecla Shift pressionada:
     Escolher se a busca fica só na vista ativa, se as instâncias de família aninhadas são excluídas e se são selecionados, em vez disso, os elementos que não correspondem.
+  vi: "Chọn các phần tử đạt bất kỳ Filter của View nào bạn chọn. Theo mặc định, việc tìm kiếm bao phủ View đang hoạt động và bỏ qua các Instance của Family lồng nhau (nested).\n\nShift-click:\nChọn có chỉ tìm trong View đang hoạt động hay không, có loại trừ Instance của Family lồng nhau hay không, và có chọn các phần tử không đạt thay vào đó hay không."
 context: doc-project

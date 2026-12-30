@@ -7,6 +7,7 @@ title:
   es_es: Fijar/Desfijar referencias en masa ●
   de_de: Referenzen massenhaft (ent-)sperren ●
   pt_br: Fixar/Desafixar Referências em Massa ●
+  vi: "Pin/Unpin References hàng loạt ●"
 tooltip:
   en_us: |-
     Choose categories and pin all unpinned instances in those categories.
@@ -48,3 +49,4 @@ tooltip:
 
     Clique mantendo a tecla Shift pressionada:
     Desafixa todas as instâncias fixadas nas categorias selecionadas.
+  vi: "Chọn các category và pin tất cả Instance chưa pin trong các category đó.\n\nShift-click:\nUnpin các Instance đã pin trong các category đã chọn."

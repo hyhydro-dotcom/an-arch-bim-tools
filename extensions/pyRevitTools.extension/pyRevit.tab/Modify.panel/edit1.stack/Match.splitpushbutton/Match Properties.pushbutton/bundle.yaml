@@ -7,6 +7,7 @@ title:
   es_es: Coincidir propiedades ●
   de_de: Kopiere Eigenschaften ●
   pt_br: Igualar Propriedades ●
+  vi: "Match thuộc tính ●"
 tooltip:
   en_us: |-
     Match instance or type properties between elements and their types.
@@ -50,6 +51,7 @@ tooltip:
 
     Clique mantendo a tecla Shift pressionada:
     Reaplicar as propriedades igualadas anteriores
+  vi: "Match thuộc tính Instance hoặc Type giữa các phần tử và Type của chúng.\n\nShift-click:\nÁp dụng lại các thuộc tính đã match trước đó."
 author: '{{author}}'
 engine:
   persistent: true

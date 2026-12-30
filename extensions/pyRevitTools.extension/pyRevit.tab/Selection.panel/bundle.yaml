@@ -7,6 +7,7 @@ title:
   es_es: Selección
   de_de: Auswahl
   pt_br: Seleção
+  vi: "Selection"
 layout:
   - Pick
   - Set Workset

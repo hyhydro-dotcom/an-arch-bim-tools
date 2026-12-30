@@ -12,6 +12,7 @@ title:
   de_de: |-
     Exportiere Bauteilliste in eine CSV ●
   pt_br: Exportar Tabelas para CSV ●
+  vi: "Xuất Schedule ra CSV ●"
 tooltip:
   en_us: |-
     Export selected schedules to CSV files in a folder you choose.
@@ -58,5 +59,6 @@ tooltip:
     
     Clique mantendo a tecla Shift pressionada:
     Escolher locais de saída padrão
+  vi: "Xuất các Schedule đã chọn ra file CSV trong một thư mục bạn chọn.\n\nShift-click:\nChọn thư mục đích mặc định và việc có mở file CSV hoặc bao gồm tiêu đề hay không."
 context:
   - doc-project

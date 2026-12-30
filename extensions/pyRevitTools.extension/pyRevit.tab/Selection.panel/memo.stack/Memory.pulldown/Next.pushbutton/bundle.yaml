@@ -8,6 +8,7 @@ title:
   es_es: Siguiente ●
   de_de: Nächstes Element im Speicher wählen ●
   pt_br: Próximo ●
+  vi: "Tiếp theo ●"
 tooltip:
   en_us: |-
     Select the next element in the selection memory, in order of element id. A normal click advances one element; after the last element it wraps around to the first.
@@ -49,6 +50,7 @@ tooltip:
 
     Shift 키를 누르고 클릭:
     선택 메모리에서 열 요소씩 앞으로 이동합니다.
+  vi: "Chọn phần tử tiếp theo trong bộ nhớ Selection, theo thứ tự element id. Nhấp thường sẽ tiến một phần tử; sau phần tử cuối cùng sẽ quay vòng về phần tử đầu tiên.\n\nShift-click:\nTiến mười phần tử trong bộ nhớ Selection."
 context:
   any:
     - doc-project

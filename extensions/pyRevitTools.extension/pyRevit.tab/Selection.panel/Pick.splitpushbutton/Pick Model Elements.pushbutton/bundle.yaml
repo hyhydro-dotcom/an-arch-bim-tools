@@ -7,6 +7,7 @@ title:
   es_es: Elegir elementos de modelo
   de_de: Nur Modell Elemente auswählen
   pt_br: Selecionar Elementos de Modelo
+  vi: "Chọn phần tử mô hình"
 tooltip:
   en_us: |-
     Draw a rectangle to select only the model elements inside it. View-specific elements such as detail lines, text notes, dimensions and tags are left out. The result replaces the current selection.
@@ -24,6 +25,7 @@ tooltip:
     Ein Rechteck aufziehen, um nur die Modellelemente darin auszuwählen. Ansichtsspezifische Elemente wie Detaillinien, Textnotizen, Bemaßungen und Beschriftungen werden ausgelassen. Das Ergebnis ersetzt die aktuelle Auswahl.
   pt_br: |-
     Desenhe um retângulo para selecionar apenas os elementos de modelo dentro dele. Elementos específicos da vista, como linhas de detalhe, notas de texto, cotas e etiquetas, ficam de fora. O resultado substitui a seleção atual.
+  vi: "Vẽ một hình chữ nhật để chỉ chọn các phần tử mô hình bên trong. Các phần tử riêng theo View như detail line, ghi chú văn bản, kích thước và Tag sẽ bị loại trừ. Kết quả thay thế Selection hiện tại."
 context:
   not_any:
     - active-schedule

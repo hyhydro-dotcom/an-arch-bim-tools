@@ -8,6 +8,7 @@ title:
   es_es: Pegar estado ●
   de_de: Zustand einfügen ●
   pt_br: Colar Estado ●
+  vi: "Dán trạng thái ●"
 tooltip:
   en_us: |-
     Apply a property copied with Copy State to the active view, or to the selected views or viewports. If several copied properties fit, a dialog lets you choose one.
@@ -49,6 +50,7 @@ tooltip:
 
     Shift 키를 누르고 클릭:
     뷰포트 배치를 붙여넣을 때 X축만, Y축만, 또는 둘 다 정렬할지 선택합니다.
+  vi: "Áp dụng một thuộc tính đã sao chép bằng Copy State vào View đang hoạt động, hoặc vào các View hay viewport đã chọn. Nếu có nhiều thuộc tính đã sao chép phù hợp, một hộp thoại cho phép bạn chọn một thuộc tính.\n\nShift-click:\nKhi dán vị trí viewport, chọn căn chỉnh chỉ trục X, chỉ trục Y hay cả hai."
 author: >-
   Gui Talarico
 

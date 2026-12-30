@@ -7,6 +7,7 @@ title:
   es_es: Invertir selección ●
   de_de: Aktuelle Auswahl invertieren ●
   pt_br: Inverter Seleção ●
+  vi: "Đảo ngược Selection ●"
 tooltip:
   en_us: |-
     Invert the selection in the active view: select every element of the view that is not selected now and deselect the rest. Members of groups are skipped, so a group is selected as a whole.
@@ -48,4 +49,5 @@ tooltip:
 
     Clique mantendo a tecla Shift pressionada:
     Selecionar os membros dos grupos além dos próprios grupos.
+  vi: "Đảo ngược Selection trong View đang hoạt động: chọn mọi phần tử của View hiện chưa được chọn và bỏ chọn phần còn lại. Thành viên của group bị bỏ qua, nhờ đó group được chọn như một thể thống nhất.\n\nShift-click:\nChọn cả thành viên của group lẫn chính các group."
 context: selection

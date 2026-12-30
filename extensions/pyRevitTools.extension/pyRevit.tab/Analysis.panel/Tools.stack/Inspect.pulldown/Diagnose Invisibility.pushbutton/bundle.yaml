@@ -7,6 +7,7 @@ title:
   ko: 비가시성 진단
   chinese_s: 诊断 不可见性
   pt_br: Diagnosticar Invisibilidade
+  vi: "Chẩn đoán không hiển thị"
 
 tooltip:
   en_us: |-
@@ -49,5 +50,6 @@ tooltip:
 
     Shift 키를 누르고 클릭:
     활성 뷰에서 숨겨진 모든 요소를 사유별 색상으로 Revit에 그려 보여 줍니다.
+  vi: "Giải thích vì sao (các) phần tử đã chọn (hoặc được pick) không hiển thị trong View được chọn - kiểm tra Workset, Phase, design option, khả năng hiển thị Category/subcategory, trạng thái ẩn của phần tử, Filter của View, crop region, section box, view range, View Template, và quyền sở hữu theo View. Trong cửa sổ output WebView2, báo cáo có tính tương tác: sửa lỗi một lần nhấp, Selection và bản xem trước 3D vùng cắt của View. Bạn có thể thêm hoặc xóa phần tử và View tại đó, đồng thời ẩn hoặc hiện phần tử trên nhiều View.\n\nShift-click:\nHiển thị mọi phần tử bị ẩn trong View đang hoạt động, được vẽ trong Revit bằng một màu cho mỗi lý do."
 engine:
   persistent: true

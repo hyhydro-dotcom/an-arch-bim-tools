@@ -7,6 +7,7 @@ title:
   es_es: Mantener reflejados ●
   de_de: Nur gespiegelte Elemente in aktueller Auswahl belassen ●
   pt_br: Manter Espelhados ●
+  vi: "Giữ phần tử đã mirror ●"
 tooltip:
   en_us: |-
     Keep only the mirrored family instances in the current selection; all other elements are dropped. With nothing selected, draw a rectangle to select the mirrored family instances inside it.
@@ -48,6 +49,7 @@ tooltip:
 
     Clique mantendo a tecla Shift pressionada:
     Manter apenas as instâncias de família que não estão espelhadas.
+  vi: "Chỉ giữ các Instance của Family đã mirror trong Selection hiện tại; mọi phần tử khác bị loại bỏ. Khi chưa chọn gì, vẽ một hình chữ nhật để chọn các Instance của Family đã mirror bên trong.\n\nShift-click:\nChỉ giữ các Instance của Family chưa mirror."
 context:
   any:
     - selection
