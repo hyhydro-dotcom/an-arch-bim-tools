@@ -20,6 +20,27 @@ public sealed class PublishInstallerToCiReleaseModule : Module
 
     protected override async Task ExecuteModuleAsync(IModuleContext context, CancellationToken cancellationToken)
     {
+        try
+        {
+            await ExecuteCoreAsync(context, cancellationToken);
+        }
+        catch (Exception exception)
+        {
+            var detail = exception.ToString();
+            if (detail.Length > 3000)
+            {
+                detail = detail[..3000];
+            }
+
+            Console.WriteLine(
+                "::error::PublishInstallerToCiRelease failed: "
+                + detail.Replace("%", "%25").Replace("\r", "%0D").Replace("\n", "%0A"));
+            throw;
+        }
+    }
+
+    private async Task ExecuteCoreAsync(IModuleContext context, CancellationToken cancellationToken)
+    {
         var installer = Directory.Exists(PyRevitPaths.DistPath)
             ? Directory.GetFiles(PyRevitPaths.DistPath, "AnArchBIMTools_*.exe")
                 .OrderByDescending(File.GetLastWriteTimeUtc)
@@ -101,6 +122,12 @@ public sealed class PublishInstallerToCiReleaseModule : Module
             }
         }
 
+        var fromGitConfig = TokenFromExtraHeader(ReadGitExtraHeader());
+        if (fromGitConfig is not null)
+        {
+            return fromGitConfig;
+        }
+
         var gitConfig = Path.Combine(PyRevitPaths.Root, ".git", "config");
         if (!File.Exists(gitConfig))
         {
@@ -116,21 +143,62 @@ public sealed class PublishInstallerToCiReleaseModule : Module
                 continue;
             }
 
-            try
+            var token = TokenFromExtraHeader(line[(index + marker.Length)..].Trim());
+            if (token is not null)
             {
-                var decoded = Encoding.UTF8.GetString(
-                    Convert.FromBase64String(line[(index + marker.Length)..].Trim()));
-                var separator = decoded.IndexOf(':');
-                if (separator >= 0 && separator + 1 < decoded.Length)
-                {
-                    return decoded[(separator + 1)..];
-                }
-            }
-            catch (FormatException)
-            {
+                return token;
             }
         }
 
         return null;
+    }
+
+    private static string? ReadGitExtraHeader()
+    {
+        try
+        {
+            using var process = System.Diagnostics.Process.Start(new System.Diagnostics.ProcessStartInfo
+            {
+                FileName = "git",
+                ArgumentList = { "-C", PyRevitPaths.Root, "config", "--get", "http.https://github.com/.extraheader" },
+                UseShellExecute = false,
+                RedirectStandardOutput = true,
+                RedirectStandardError = true,
+                CreateNoWindow = true,
+            });
+            if (process is null)
+            {
+                return null;
+            }
+
+            var output = process.StandardOutput.ReadToEnd();
+            process.WaitForExit();
+            var marker = "AUTHORIZATION: basic ";
+            var index = output.IndexOf(marker, StringComparison.OrdinalIgnoreCase);
+            return index < 0 ? null : output[(index + marker.Length)..].Trim();
+        }
+        catch (Exception)
+        {
+            return null;
+        }
+    }
+
+    private static string? TokenFromExtraHeader(string? base64)
+    {
+        if (string.IsNullOrWhiteSpace(base64))
+        {
+            return null;
+        }
+
+        try
+        {
+            var decoded = Encoding.UTF8.GetString(Convert.FromBase64String(base64.Trim()));
+            var separator = decoded.IndexOf(':');
+            return separator >= 0 && separator + 1 < decoded.Length ? decoded[(separator + 1)..] : null;
+        }
+        catch (FormatException)
+        {
+            return null;
+        }
     }
 }
