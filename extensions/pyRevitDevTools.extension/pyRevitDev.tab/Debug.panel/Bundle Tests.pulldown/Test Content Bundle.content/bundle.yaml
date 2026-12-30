@@ -1,4 +1,8 @@
-title: Test Content Bundle (Custom Title)
-tooltip: Test Content Bundle Tooltip
+title:
+  en_us: "Test Content Bundle (Custom Title)"
+  vi: "Kiểm tra Content Bundle (Tiêu đề tùy chỉnh)"
+tooltip:
+  en_us: "Test Content Bundle Tooltip"
+  vi: "Tooltip kiểm tra Content Bundle"
 author: "{{author}}"
 highlight: new

@@ -1,6 +1,7 @@
-title: Test Log Output - IronPython
-tooltip: >-
-  Output/log regression test for the IronPython engine: rapid stdout, every
-  logger level, print/logger/print_html ordering, emoji and unicode, a trailing
-  error log, and the full traceback from an uncaught exception must all render.
+title:
+  en_us: "Test Log Output - IronPython"
+  vi: "Kiểm tra Log Output - IronPython"
+tooltip:
+  en_us: "Output/log regression test for the IronPython engine: rapid stdout, every logger level, print/logger/print_html ordering, emoji and unicode, a trailing error log, and the full traceback from an uncaught exception must all render."
+  vi: "Kiểm tra hồi quy output/log cho engine IronPython: stdout nhanh, mọi cấp độ logger, thứ tự print/logger/print_html, emoji và unicode, một log lỗi ở cuối, và toàn bộ traceback từ một exception chưa được bắt đều phải hiển thị."
 context: zero-doc

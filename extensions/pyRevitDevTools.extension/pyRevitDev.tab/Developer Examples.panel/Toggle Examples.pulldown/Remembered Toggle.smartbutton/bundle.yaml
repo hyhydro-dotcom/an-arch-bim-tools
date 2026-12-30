@@ -1,8 +1,7 @@
-title: Remembered Toggle
-tooltip: >-
-  Smart button example - a toggle whose state survives Revit restarts.
-
-  __selfinit__ shows the saved state when pyRevit loads. A click flips the
-  state, saves it in the pyRevit user config and switches between on.png and
-  off.png.
+title:
+  en_us: "Remembered Toggle"
+  vi: "Toggle ghi nhớ"
+tooltip:
+  en_us: "Smart button example - a toggle whose state survives Revit restarts.\n__selfinit__ shows the saved state when pyRevit loads. A click flips the state, saves it in the pyRevit user config and switches between on.png and off.png."
+  vi: "Ví dụ smart button - một toggle mà trạng thái vẫn được giữ sau khi khởi động lại Revit.\n__selfinit__ hiển thị trạng thái đã lưu khi pyRevit tải. Một lần nhấp sẽ đảo trạng thái, lưu vào cấu hình người dùng của pyRevit và chuyển đổi giữa on.png và off.png."
 context: zero-doc

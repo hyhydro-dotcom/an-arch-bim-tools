@@ -1,8 +1,7 @@
-title: Shared B
-tooltip: >-
-  Checkbox example - handlers imported from a module that Shared A also uses.
-
-  Each change saves this checkbox's state and shows in its label how often it
-  changed since the last reload. Shared A uses the same handlers but keeps its
-  own state and count.
+title:
+  en_us: "Shared B"
+  vi: "Shared B"
+tooltip:
+  en_us: "Checkbox example - handlers imported from a module that Shared A also uses.\nEach change saves this checkbox's state and shows in its label how often it changed since the last reload. Shared A uses the same handlers but keeps its own state and count."
+  vi: "Ví dụ checkbox - các handler được import từ một module mà Shared A cũng dùng.\nMỗi lần thay đổi sẽ lưu trạng thái của checkbox này và hiển thị trong nhãn số lần nó đã thay đổi kể từ lần Reload gần nhất. Shared A dùng cùng các handler nhưng giữ trạng thái và số đếm riêng."
 checked: false

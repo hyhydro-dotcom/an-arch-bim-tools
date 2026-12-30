@@ -1,3 +1,7 @@
-title: Open CPython Dockable Pane
-tooltip: Open the CPython Page-based dockable pane. Needs register_cpython_panel = true in the [devtools_examples] config section and a Revit restart.
+title:
+  en_us: "Open CPython Dockable Pane"
+  vi: "Mở Dockable Pane CPython"
+tooltip:
+  en_us: "Open the CPython Page-based dockable pane. Needs register_cpython_panel = true in the [devtools_examples] config section and a Revit restart."
+  vi: "Mở dockable pane dạng Page của CPython. Cần register_cpython_panel = true trong mục cấu hình [devtools_examples] và khởi động lại Revit."
 context: zero-doc

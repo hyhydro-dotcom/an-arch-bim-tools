@@ -1,9 +1,7 @@
-title: View Counter
-tooltip: >-
-  Smart button example - listens to a Revit event while it is on.
-
-  __selfinit__ subscribes a ViewActivated handler with events.replace_handler,
-  so a pyRevit reload replaces it instead of adding a second one. While the
-  toggle is on, the handler counts activated views; turning it off reports the
-  count. The state lasts for the Revit session.
+title:
+  en_us: "View Counter"
+  vi: "Đếm View"
+tooltip:
+  en_us: "Smart button example - listens to a Revit event while it is on.\n__selfinit__ subscribes a ViewActivated handler with events.replace_handler, so a pyRevit reload replaces it instead of adding a second one. While the toggle is on, the handler counts activated views; turning it off reports the count. The state lasts for the Revit session."
+  vi: "Ví dụ smart button - lắng nghe một sự kiện Revit khi đang bật.\n__selfinit__ đăng ký một handler ViewActivated bằng events.replace_handler, để việc Reload pyRevit thay thế handler đó thay vì thêm handler thứ hai. Khi toggle đang bật, handler đếm các View được kích hoạt; tắt toggle sẽ báo cáo số đếm. Trạng thái tồn tại trong phiên Revit."
 context: zero-doc

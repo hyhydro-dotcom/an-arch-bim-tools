@@ -1,5 +1,9 @@
-title: Test Grasshopper (Custom Title)
-tooltip: Test Grasshopper Tooltip
+title:
+  en_us: "Test Grasshopper (Custom Title)"
+  vi: "Kiểm tra Grasshopper (Tiêu đề tùy chỉnh)"
+tooltip:
+  en_us: "Test Grasshopper Tooltip"
+  vi: "Tooltip kiểm tra Grasshopper"
 author: "{{author}}"
 highlight: new
 references:

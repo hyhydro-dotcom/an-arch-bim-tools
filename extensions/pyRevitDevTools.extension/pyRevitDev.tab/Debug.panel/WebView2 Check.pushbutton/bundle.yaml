@@ -1,8 +1,7 @@
-title: "WebView2\nCheck"
-tooltip: >-
-  Validate the output window renders with WebView2 (Chromium): engine identity
-  and runtime version, Chromium user agent, html/script/style injection and
-  script execution, markdown link conversion, progress bar dom, revit://
-  deep-link anchors, the removed legacy renderer property, and the WebView2
-  user-data folder. Results print as a pass/fail table.
+title:
+  en_us: "WebView2\nCheck"
+  vi: "WebView2\nKiểm tra"
+tooltip:
+  en_us: "Validate the output window renders with WebView2 (Chromium): engine identity and runtime version, Chromium user agent, html/script/style injection and script execution, markdown link conversion, progress bar dom, revit:// deep-link anchors, the removed legacy renderer property, and the WebView2 user-data folder. Results print as a pass/fail table."
+  vi: "Kiểm tra cửa sổ output render bằng WebView2 (Chromium): danh tính engine và phiên bản runtime, user agent của Chromium, việc chèn html/script/style và thực thi script, chuyển đổi liên kết markdown, DOM của thanh tiến trình, neo deep-link revit://, thuộc tính renderer cũ đã bị loại bỏ, và thư mục dữ liệu người dùng của WebView2. Kết quả được in dưới dạng bảng đạt/không đạt."
 context: zero-doc

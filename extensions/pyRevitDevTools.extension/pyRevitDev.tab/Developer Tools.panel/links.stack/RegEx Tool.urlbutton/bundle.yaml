@@ -1,4 +1,6 @@
-tooltip: Opens RegExr website that is used to create and test regular expressions
+tooltip:
+  en_us: "Opens RegExr website that is used to create and test regular expressions"
+  vi: "Mở trang web RegExr dùng để tạo và kiểm tra biểu thức chính quy"
 author: "{{author}}"
 hyperlink: "http://regexr.com/"
 context: zero-doc

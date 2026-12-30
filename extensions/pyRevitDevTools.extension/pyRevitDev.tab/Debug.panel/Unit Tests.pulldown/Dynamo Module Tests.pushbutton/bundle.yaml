@@ -1,4 +1,8 @@
-title: Dynamo Tests
-tooltip: Assert Dynamo starts and evaluates a fresh token without changing the model. Close existing Dynamo graphs first. Runs locally outside CI.
+title:
+  en_us: "Dynamo Tests"
+  vi: "Kiểm tra Dynamo"
+tooltip:
+  en_us: "Assert Dynamo starts and evaluates a fresh token without changing the model. Close existing Dynamo graphs first. Runs locally outside CI."
+  vi: "Xác nhận Dynamo khởi động và đánh giá một token mới mà không thay đổi model. Hãy đóng các graph Dynamo đang mở trước. Chạy cục bộ ngoài CI."
 context: doc-project
 inherit_icon: false

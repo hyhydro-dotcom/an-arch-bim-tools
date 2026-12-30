@@ -1,2 +1,6 @@
-title: Shoulder
-tooltip: Test CheckBox Stack - second of two stacked checkboxes, unchecked by default
+title:
+  en_us: "Shoulder"
+  vi: "Shoulder"
+tooltip:
+  en_us: "Test CheckBox Stack - second of two stacked checkboxes, unchecked by default"
+  vi: "Kiểm tra CheckBox Stack - checkbox thứ hai trong hai checkbox xếp chồng, không được chọn theo mặc định"

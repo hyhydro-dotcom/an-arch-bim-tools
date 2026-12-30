@@ -6,9 +6,10 @@ title:
   chinese_s: 测试包
   es_es: Probar paquete pyRevit (Título personalizado)
   de_de: Test pyRevit Bundle (Titel personalisiert)
-tooltip: |
-  Test pyRevit Bundle Tooltip
-  {{template_test}}
+  vi: "Kiểm tra bundle pyRevit (Tiêu đề tùy chỉnh)"
+tooltip:
+  en_us: "Test pyRevit Bundle Tooltip\n{{template_test}}\n"
+  vi: "Tooltip kiểm tra bundle pyRevit\n{{template_test}}\n"
 media: tooltip.mp4
 help_url: "{{docpath}}"
 authors:

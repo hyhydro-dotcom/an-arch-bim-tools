@@ -1,2 +1,4 @@
-tooltip: Test CPython Debugger
+tooltip:
+  en_us: "Test CPython Debugger"
+  vi: "Kiểm tra CPython Debugger"
 context: zero-doc

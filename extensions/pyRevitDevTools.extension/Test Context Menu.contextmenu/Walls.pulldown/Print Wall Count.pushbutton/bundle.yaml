@@ -1,3 +1,7 @@
-title: Print Wall Count
-tooltip: Test context menu - this item is only in the menu while walls are selected.
+title:
+  en_us: "Print Wall Count"
+  vi: "In số lượng tường"
+tooltip:
+  en_us: "Test context menu - this item is only in the menu while walls are selected."
+  vi: "Kiểm tra menu ngữ cảnh - mục này chỉ xuất hiện trong menu khi tường đang được chọn."
 context: OST_Walls

@@ -1,5 +1,9 @@
-title: Test DynamoBIM Headless Forced Manual
-tooltip: 'Regression test for a headless Dynamo run whose bundle forces the graph to Manual. The graph is saved on Automatic, but the bundle sets dynamo_force_manual_run and runs in automation mode, where Dynamo only runs Automatic graphs. Click the button in non debug mode: pyRevit must show a "Dynamo would not run the graph" dialog naming dynamo_force_manual_run, and no Dynamo_Forced_Manual_SHOULD_NOT_RUN_*.txt file may appear in C:\Temp.'
+title:
+  en_us: "Test DynamoBIM Headless Forced Manual"
+  vi: "Kiểm tra DynamoBIM Headless Forced Manual"
+tooltip:
+  en_us: "Regression test for a headless Dynamo run whose bundle forces the graph to Manual. The graph is saved on Automatic, but the bundle sets dynamo_force_manual_run and runs in automation mode, where Dynamo only runs Automatic graphs. Click the button in non debug mode: pyRevit must show a \"Dynamo would not run the graph\" dialog naming dynamo_force_manual_run, and no Dynamo_Forced_Manual_SHOULD_NOT_RUN_*.txt file may appear in C:\\Temp."
+  vi: "Kiểm tra hồi quy cho một lần chạy Dynamo headless mà bundle của nó ép graph sang Manual. Graph được lưu ở chế độ Automatic, nhưng bundle đặt dynamo_force_manual_run và chạy ở chế độ tự động hóa, nơi Dynamo chỉ chạy các graph Automatic. Nhấp nút ở chế độ không debug: pyRevit phải hiển thị hộp thoại \"Dynamo would not run the graph\" nêu tên dynamo_force_manual_run, và không tệp Dynamo_Forced_Manual_SHOULD_NOT_RUN_*.txt nào được xuất hiện trong C:\\Temp."
 author: "{{author}}"
 highlight: new
 min_revit_version: '2024'

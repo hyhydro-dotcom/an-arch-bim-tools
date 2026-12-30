@@ -1,2 +1,6 @@
-title: Ring
-tooltip: Ring button of an icon-only stack. The title is not shown, so the tooltip names it.
+title:
+  en_us: "Ring"
+  vi: "Vòng"
+tooltip:
+  en_us: "Ring button of an icon-only stack. The title is not shown, so the tooltip names it."
+  vi: "Nút vòng của một stack chỉ có icon. Tiêu đề không được hiển thị, nên tooltip sẽ nêu tên nút."

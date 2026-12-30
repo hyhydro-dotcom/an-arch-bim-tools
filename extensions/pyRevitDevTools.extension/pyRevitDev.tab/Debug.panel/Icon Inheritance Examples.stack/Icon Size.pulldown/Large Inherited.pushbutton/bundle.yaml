@@ -1,3 +1,7 @@
-title: Large Inherited
+title:
+  en_us: "Large Inherited"
+  vi: "Kế thừa lớn"
 large_icon: true
-tooltip: Inherits the pulldown icon and opts into large icon display.
+tooltip:
+  en_us: "Inherits the pulldown icon and opts into large icon display."
+  vi: "Kế thừa icon của pulldown và chọn hiển thị icon lớn."

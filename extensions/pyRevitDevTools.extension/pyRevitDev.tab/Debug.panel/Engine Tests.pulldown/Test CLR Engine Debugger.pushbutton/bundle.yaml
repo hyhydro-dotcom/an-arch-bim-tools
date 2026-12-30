@@ -1,3 +1,7 @@
-title: Test CLR Engine Debugger
-tooltip: Test CLR Engine Debugger
+title:
+  en_us: "Test CLR Engine Debugger"
+  vi: "Kiểm tra CLR Engine Debugger"
+tooltip:
+  en_us: "Test CLR Engine Debugger"
+  vi: "Kiểm tra CLR Engine Debugger"
 author: "{{author}}"

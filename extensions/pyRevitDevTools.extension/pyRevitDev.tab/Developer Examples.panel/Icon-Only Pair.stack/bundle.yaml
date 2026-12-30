@@ -1,4 +1,6 @@
-title: Icon-Only Pair
+title:
+  en_us: "Icon-Only Pair"
+  vi: "Cặp chỉ icon"
 show_text: false
 layout:
   - Circle

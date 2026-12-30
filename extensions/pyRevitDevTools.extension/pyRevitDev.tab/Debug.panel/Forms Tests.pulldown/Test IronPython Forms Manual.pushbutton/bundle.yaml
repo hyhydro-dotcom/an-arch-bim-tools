@@ -1,3 +1,7 @@
-title: Test IronPython Forms Manual
-tooltip: Open the standard pyRevit forms manually using the IronPython engine.
+title:
+  en_us: "Test IronPython Forms Manual"
+  vi: "Kiểm tra Forms IronPython thủ công"
+tooltip:
+  en_us: "Open the standard pyRevit forms manually using the IronPython engine."
+  vi: "Mở thủ công các form tiêu chuẩn của pyRevit bằng engine IronPython."
 context: zero-doc

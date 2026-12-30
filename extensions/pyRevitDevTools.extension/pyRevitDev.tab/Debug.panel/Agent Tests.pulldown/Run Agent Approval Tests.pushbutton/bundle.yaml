@@ -1,7 +1,9 @@
-title: Run Agent Approval Tests
-tooltip: >-
-  Check the approval prompt of the 'ask' policy, answered through Revit's
-  dialog event. If a prompt stays on screen, click the button its title names.
+title:
+  en_us: "Run Agent Approval Tests"
+  vi: "Chạy kiểm tra phê duyệt Agent"
+tooltip:
+  en_us: "Check the approval prompt of the 'ask' policy, answered through Revit's dialog event. If a prompt stays on screen, click the button its title names."
+  vi: "Kiểm tra hộp nhắc phê duyệt của chính sách 'ask', được trả lời thông qua sự kiện hộp thoại của Revit. Nếu hộp nhắc vẫn hiển thị trên màn hình, hãy nhấp nút mà tiêu đề của nó nêu tên."
 context: zero-doc
 engine:
   clean: true

@@ -1,8 +1,7 @@
-title: Saved Setting
-tooltip: >-
-  Checkbox example - stores a setting that a command reads.
-
-  Checkbox handlers run outside Revit API context, so this checkbox only
-  stores its state. Toggle Examples > Show Saved Setting reads it from a
-  command, which is where a tool would change the model.
+title:
+  en_us: "Saved Setting"
+  vi: "Cài đặt đã lưu"
+tooltip:
+  en_us: "Checkbox example - stores a setting that a command reads.\nCheckbox handlers run outside Revit API context, so this checkbox only stores its state. Toggle Examples > Show Saved Setting reads it from a command, which is where a tool would change the model."
+  vi: "Ví dụ checkbox - lưu một cài đặt mà một lệnh sẽ đọc.\nHandler của checkbox chạy ngoài ngữ cảnh Revit API, nên checkbox này chỉ lưu trạng thái của nó. Toggle Examples > Show Saved Setting đọc trạng thái đó từ một lệnh, nơi một công cụ sẽ thay đổi model."
 checked: false

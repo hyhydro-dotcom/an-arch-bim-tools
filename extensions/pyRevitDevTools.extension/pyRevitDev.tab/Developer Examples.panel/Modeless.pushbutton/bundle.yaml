@@ -1,8 +1,8 @@
-title: Modeless ●
-tooltip: |-
-    Launch modeless, bring up when minimized, max 1 window.
-
-    Shift-click:
-    Bypass max 1 window guard.
+title:
+  en_us: "Modeless ●"
+  vi: "Modeless ●"
+tooltip:
+  en_us: "Launch modeless, bring up when minimized, max 1 window.\n\nShift-click:\nBypass max 1 window guard."
+  vi: "Khởi chạy dạng modeless, đưa lên phía trước khi bị thu nhỏ, tối đa 1 cửa sổ.\n\nShift-click:\nBỏ qua giới hạn tối đa 1 cửa sổ."
 engine:
   persistent: true

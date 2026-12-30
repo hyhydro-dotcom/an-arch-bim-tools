@@ -1,9 +1,9 @@
-title: "Temporary\nGraphics"
-tooltip: |-
-  Place a clickable warning icon on a picked element.
-
-  Shift-click:
-  Remove the icons this button placed.
+title:
+  en_us: "Temporary\nGraphics"
+  vi: "Đồ họa\ntạm thời"
+tooltip:
+  en_us: "Place a clickable warning icon on a picked element.\n\nShift-click:\nRemove the icons this button placed."
+  vi: "Đặt một icon cảnh báo có thể nhấp lên phần tử được chọn.\n\nShift-click:\nXóa các icon mà nút này đã đặt."
 min_revit_version: 2022
 engine:
   persistent: true

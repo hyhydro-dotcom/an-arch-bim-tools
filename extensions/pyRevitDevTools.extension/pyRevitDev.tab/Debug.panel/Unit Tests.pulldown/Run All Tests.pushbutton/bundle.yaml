@@ -1,6 +1,5 @@
 context: doc-project
-tooltip: >-
-  Discovers every test module in pyrevit.unittests and runs it through the
-  pyRevit test runner. Requires an open project document so the
-  document-dependent tests run instead of skipping.
+tooltip:
+  en_us: "Discovers every test module in pyrevit.unittests and runs it through the pyRevit test runner. Requires an open project document so the document-dependent tests run instead of skipping."
+  vi: "Tìm mọi module kiểm tra trong pyrevit.unittests và chạy chúng thông qua trình chạy kiểm tra của pyRevit. Yêu cầu một tài liệu project đang mở để các kiểm tra phụ thuộc vào tài liệu được chạy thay vì bị bỏ qua."
 inherit_icon: false

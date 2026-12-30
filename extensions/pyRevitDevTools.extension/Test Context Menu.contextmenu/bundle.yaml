@@ -1,4 +1,6 @@
-title: Test Context Menu
+title:
+  en_us: "Test Context Menu"
+  vi: "Kiểm tra menu ngữ cảnh"
 layout:
   - Print Selection
   - -----

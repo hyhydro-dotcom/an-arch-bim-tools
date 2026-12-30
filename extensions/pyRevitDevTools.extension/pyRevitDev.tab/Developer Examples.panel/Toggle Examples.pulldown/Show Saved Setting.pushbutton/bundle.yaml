@@ -1,3 +1,7 @@
-title: Show Saved Setting
-tooltip: Command example - reads the setting that the Saved Setting checkbox stored
+title:
+  en_us: "Show Saved Setting"
+  vi: "Hiển thị cài đặt đã lưu"
+tooltip:
+  en_us: "Command example - reads the setting that the Saved Setting checkbox stored"
+  vi: "Ví dụ lệnh - đọc cài đặt mà checkbox Saved Setting đã lưu"
 context: zero-doc
