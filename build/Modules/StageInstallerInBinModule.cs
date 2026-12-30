@@ -11,6 +11,7 @@ namespace Build.Modules;
 /// full installer without needing a separate release workflow.
 /// </summary>
 [DependsOn<BuildInstallersModule>]
+[DependsOn<BinCompleteModule>(Optional = true)]
 public sealed class StageInstallerInBinModule : Module
 {
     protected override Task ExecuteModuleAsync(IModuleContext context, CancellationToken cancellationToken)

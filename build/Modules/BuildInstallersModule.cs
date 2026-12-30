@@ -12,14 +12,13 @@ namespace Build.Modules;
 [DependsOn<RejectTestSignedBinariesModule>]
 [DependsOn<RestoreStampedMetadataModule>]
 [DependsOn<SignBinariesModule>(Optional = true)]
+[DependsOn<BinCompleteModule>(Optional = true)]
 public sealed class BuildInstallersModule : Module
 {
     private const string InnoSetupDownloadUrl = "https://jrsoftware.org/download.php/is.exe";
 
     protected override async Task ExecuteModuleAsync(IModuleContext context, CancellationToken cancellationToken)
     {
-        var isccPath = await EnsureInnoSetupAsync(cancellationToken);
-
         var requiredInputs = new[]
         {
             Path.Combine(PyRevitPaths.BinPath, "pyrevit.exe"),
@@ -35,6 +34,8 @@ public sealed class BuildInstallersModule : Module
             Console.WriteLine($"::error::{message}");
             throw new FileNotFoundException(message, missingInputs[0]);
         }
+
+        var isccPath = await EnsureInnoSetupAsync(cancellationToken);
 
         Directory.CreateDirectory(PyRevitPaths.DistPath);
         foreach (var script in PyRevitPaths.InstallerScripts)

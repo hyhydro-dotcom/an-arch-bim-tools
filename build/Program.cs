@@ -139,4 +139,20 @@ if (modes.Notify)
     builder.Services.AddModule<NotifyIssuesModule>();
 }
 
-await builder.Build().RunAsync();
+try
+{
+    await builder.Build().RunAsync();
+}
+catch (Exception exception)
+{
+    var detail = exception.ToString();
+    if (detail.Length > 3500)
+    {
+        detail = detail[..3500];
+    }
+
+    Console.WriteLine(
+        "::error::Pipeline failed: "
+        + detail.Replace("%", "%25").Replace("\r", "%0D").Replace("\n", "%0A"));
+    throw;
+}
